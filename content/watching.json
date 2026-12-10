@@ -109,30 +109,6 @@
     ]
   },
   {
-    "id": 237,
-    "slug": "love-on-hire",
-    "title_ja": "Love on Hire",
-    "title_en": "Love on Hire",
-    "title_th": "รับจ้างเลิกรัก",
-    "production": "North Star Entertainment × COPY A BANGKOK × WeTV Original",
-    "cast_pair": "Ginny Natnicha Pratipnatsiri × Jayna Angelina Stevens（GinJay）",
-    "status": "airing",
-    "note": "North Star Entertainment × COPY A BANGKOK × WeTV Original 制作 / 主演: Ginny Natnicha Pratipnatsiri（@ginnynatnicha）× Jayna Angelina Stevens（@aangelinaa.ss）= GinJay ペア（Poisonous Love・Lunar Secret 出演の既存ペア）/ タグライン: 「Hired to end a love, never to fall into one.」 / タイ語タイトル: รับจ้างเลิกรัก / 放送期間: 2026-10-22（木、EP1+2 ダブル放送）〜 2026-12-07 最終話 全 10 話 / 毎週木曜 20:00 タイ時間（22:00 JST）WeTV 配信 / UNCUT 版は WeTV 独占 / 情報元: @copyabangkok @northstarentertainth / ハッシュタグ #LoveOnHireTheSeries #รับจ้างเลิกรัก",
-    "cover_image": "/images/dramas/love-on-hire.jpg",
-    "cover_credit": "North Star Entertainment × COPY A BANGKOK × WeTV Original Official Poster",
-    "youtube_teaser": "https://youtu.be/M_ReeGehUP8",
-    "streaming": [
-      {
-        "platform": "WeTV Original",
-        "url": "https://wetv.vip/",
-        "note": "毎週木曜 20:00 タイ時間（22:00 JST）独占配信"
-      }
-    ],
-    "start_date": "2026-10-22",
-    "end_date": "2026-12-07",
-    "episodes": 10
-  },
-  {
     "id": 233,
     "slug": "love-me-to-hurt-me",
     "title_ja": "Love Me to Hurt Me",
@@ -261,5 +237,48 @@
     "start_date": "2026-11-07",
     "end_date": null,
     "episodes": null
+  },
+  {
+    "id": 234,
+    "slug": "buy-my-boss",
+    "title_ja": "Buy My Boss",
+    "title_en": "Buy My Boss",
+    "title_th": null,
+    "production": "FRT Entertainment",
+    "cast_pair": "Ying Anada × Aom Punyawee（YingAom）",
+    "status": "airing",
+    "synopsis": "「You're the boss at work, but not in bed.（職場では君がボス、でもベッドではそうじゃない）」── 4 人の女性を巡る、職場の権力と親密な関係の対比を描く GL。詳細は続報待ち。",
+    "note": "FRT Entertainment 制作（SHADES と同じホームスタジオ）/ 主演: 4 女優キャスト ── Ying Anada、Aom Punyawee、Pla Kewalin、Whawha Pimmada（ペア構成は続報待ち）/ 公式 IG: @buymybossofficial / タグライン: 「You're the boss at work, but not in bed.」（職場では君がボス、でもベッドではそうじゃない）/ プレミア: 2026 年 12 月 2 日（延期）、FRT Entertainment YouTube にて配信 / 情報源: @buymybossofficial 公式ポスター 2026-08-05 公開 / ハッシュタグ #BuyMyBoss #FRTentertainment / 具体的な話数・週次スケジュールは続報待ち / 主演: Ying Anada（イサラ役）× Aom Punyawee（ม่านฝัน役）= YingAom 情報元: @buymybossofficial",
+    "cover_image": "/images/dramas/buy-my-boss.jpg",
+    "cover_credit": "FRT Entertainment Official Poster (Instagram @buymybossofficial, 2026-08-05)",
+    "youtube_teaser": null,
+    "streaming": [
+      {
+        "platform": "YouTube FRT Entertainment",
+        "url": "https://www.youtube.com/@FRT.Entertainment",
+        "note": "2026-12-02 プレミア配信（週次スケジュールは続報待ち）"
+      }
+    ],
+    "start_date": "2026-12-02",
+    "end_date": null,
+    "episodes": null,
+    "cast_type": "pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "YingAom",
+        "members": [
+          "Ying Anada",
+          "Aom Punyawee"
+        ]
+      },
+      {
+        "role": "costar",
+        "members": [
+          "Pla Kewalin",
+          "Whawha Pimmada"
+        ]
+      }
+    ]
   }
 ]

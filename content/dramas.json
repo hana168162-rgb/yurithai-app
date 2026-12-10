@@ -4327,5 +4327,56 @@
       }
     ],
     "title_th": "จูเลียตแอนด์จูเลียต"
+  },
+  {
+    "id": 237,
+    "slug": "love-on-hire",
+    "title_ja": "Love on Hire",
+    "title_en": "Love on Hire",
+    "year": 2026,
+    "production": "North Star Entertainment × COPY A BANGKOK × WeTV Original",
+    "episodes": 10,
+    "status": "completed",
+    "age_rating": null,
+    "cast_pair": "Ginny Natnicha Pratipnatsiri × Jayna Angelina Stevens（GinJay）",
+    "tags": {
+      "genre": [
+        "ロマンス"
+      ],
+      "relationship": [],
+      "tone": [],
+      "pacing": [],
+      "intimacy": [],
+      "production_quality": [],
+      "warnings": []
+    },
+    "synopsis": "「Hired to end a love, never to fall into one.（恋を終わらせるために雇われたのに、恋に落ちるはずじゃなかった）」── 依頼を受けて恋を終わらせる“別れさせ屋”を軸に描く GL。",
+    "review": {
+      "highlights": [
+        "GinJay 主演",
+        "「別れさせ屋」設定の GL"
+      ],
+      "recommend_for": [
+        "GinJay ファン"
+      ],
+      "caution_for": [],
+      "body_ja": "North Star Entertainment × COPY A BANGKOK × WeTV Original 制作。主演は Ginny × Jayna（GinJay）。\n\n2026-10-22〜2026-12-07 放送、全 10 話で完結。",
+      "reviewer": "yurithai-editor"
+    },
+    "confidence": "M 中",
+    "note": "North Star Entertainment × COPY A BANGKOK × WeTV Original 制作 / 主演: Ginny Natnicha Pratipnatsiri（@ginnynatnicha）× Jayna Angelina Stevens（@aangelinaa.ss）= GinJay ペア（Poisonous Love・Lunar Secret 出演の既存ペア）/ タグライン: 「Hired to end a love, never to fall into one.」 / タイ語タイトル: รับจ้างเลิกรัก / 放送期間: 2026-10-22（木、EP1+2 ダブル放送）〜 2026-12-07 最終話 全 10 話 / 毎週木曜 20:00 タイ時間（22:00 JST）WeTV 配信 / UNCUT 版は WeTV 独占 / 情報元: @copyabangkok @northstarentertainth / ハッシュタグ #LoveOnHireTheSeries #รับจ้างเลิกรัก",
+    "cover_gradient": null,
+    "cover_image": "/images/dramas/love-on-hire.jpg",
+    "cover_credit": "North Star Entertainment × COPY A BANGKOK × WeTV Original Official Poster",
+    "instagram_post": null,
+    "youtube_teaser": "https://youtu.be/M_ReeGehUP8",
+    "streaming": [
+      {
+        "platform": "WeTV Original",
+        "url": "https://wetv.vip/",
+        "note": "毎週木曜 20:00 タイ時間（22:00 JST）独占配信"
+      }
+    ],
+    "title_th": "รับจ้างเลิกรัก"
   }
 ]

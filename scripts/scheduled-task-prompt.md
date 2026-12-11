@@ -155,4 +155,5 @@ C. 今回はスキップ
 - API が `401` → FEED_KEY の設定ミス。Hana に報告して終了
 - `failed` の error に「token」「expired」「session」「OAuthException」などが含まれる → **Instagram トークンの再認可が必要**。「グラフAPIエクスプローラで YuriThai Fetcher の Generate Access Token を押し直し、Vercel の INSTAGRAM_ACCESS_TOKEN を更新してください」と報告して終了
 - save-cover が `BLOB_READ_WRITE_TOKEN が未設定` → Vercel の Blob 接続が必要と報告
+- `failed` の error が `Invalid user id` → そのアカウントは**個人アカウント**のため API で読めない（現時点: @hgl3.5 / @remaintheseries / @starlightgirls.series）。設定ファイルで同じ制作会社のグループに入っている親アカウント（例: @starhunter_entertainment, @persona_th_official）で代わりに裏取り・ポスター確認をする。親アカウントでも確認できなければ「目視確認が必要」として permalink 付きで Hana に報告する
 - 一部アカウントだけ失敗 → 取れた分で続行し、失敗アカウントを報告

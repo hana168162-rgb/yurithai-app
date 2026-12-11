@@ -98,6 +98,6 @@ export async function GET(req: NextRequest) {
       rejected,
       accounts,
     },
-    { headers: { "Cache-Control": "no-store" } }
+    { headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } }
   );
 }

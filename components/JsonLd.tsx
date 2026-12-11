@@ -45,7 +45,9 @@ export function buildTVSeriesJsonLd({ drama, actresses }: TVSeriesData) {
     data.numberOfEpisodes = fullDrama.episodes;
   }
   if (drama.cover_image) {
-    data.image = `${SITE_URL}${drama.cover_image}`;
+    data.image = drama.cover_image.startsWith("http")
+      ? drama.cover_image
+      : `${SITE_URL}${drama.cover_image}`;
   }
   if (actresses.length > 0) {
     data.actor = actresses.map((a) => ({

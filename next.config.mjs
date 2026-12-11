@@ -5,9 +5,12 @@ const nextConfig = {
   // 画像配信: AVIF を優先、WebP をフォールバック、不可なら元の JPEG。
   // - AVIF: 対応ブラウザで WebP より 20〜30% 軽量
   // - WebP: ほぼ全ブラウザ対応、JPEG より 25〜35% 軽量
-  // ローカル画像のみ使うので domains/remotePatterns は不要。
+  // 公式ポスターは Vercel Blob に保存するため、そのドメインだけ許可する。
   images: {
     formats: ["image/avif", "image/webp"],
+    remotePatterns: [
+      { protocol: "https", hostname: "*.public.blob.vercel-storage.com" },
+    ],
   },
 
   // Vercel自動生成ドメイン（yurithai-app.vercel.app）への全アクセスを

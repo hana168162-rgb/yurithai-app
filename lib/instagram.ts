@@ -21,6 +21,17 @@ export interface IgPost {
   caption: string;
   permalink: string;
   media_type?: string;
+  /** カルーセルの場合の枚数（ポスター選択時の index 指定用） */
+  children_count?: number;
+}
+
+/** 画像取得用：1投稿分のメディア情報 */
+export interface IgMedia {
+  permalink: string;
+  media_type: string;
+  media_url?: string;
+  thumbnail_url?: string;
+  children: { media_type: string; media_url?: string }[];
 }
 
 export interface IgAccountResult {
@@ -91,7 +102,7 @@ export async function fetchAccount(
   }
 
   const safeLimit = Math.min(Math.max(limit, 1), 50);
-  const fields = `business_discovery.username(${username}){username,media.limit(${safeLimit}){caption,timestamp,permalink,media_type}}`;
+  const fields = `business_discovery.username(${username}){username,media.limit(${safeLimit}){caption,timestamp,permalink,media_type,children{media_type}}}`;
   const url =
     `https://graph.facebook.com/${version}/${igId}` +
     `?fields=${encodeURIComponent(fields)}&access_token=${encodeURIComponent(token)}`;
@@ -109,6 +120,7 @@ export async function fetchAccount(
       caption: m.caption ?? "",
       permalink: m.permalink,
       media_type: m.media_type,
+      children_count: (m as unknown as { children?: { data?: unknown[] } }).children?.data?.length,
     }));
     return { username, ok: true, posts };
   } catch (e) {
@@ -133,4 +145,55 @@ export async function fetchAccounts(
     results.push(...(await Promise.all(batch.map((u) => fetchAccount(u, limit)))));
   }
   return results;
+}
+
+/** permalink の短縮コード（/p/XXXX/ や /reel/XXXX/ の XXXX）を取り出す */
+export function shortcodeFromPermalink(url: string): string | null {
+  const m = url.match(/instagram\.com\/(?:[^/]+\/)?(?:p|reel|tv)\/([A-Za-z0-9_-]+)/i);
+  return m ? m[1] : null;
+}
+
+/**
+ * 指定アカウントの直近投稿から、permalink が一致する投稿のメディア情報を返す。
+ * Business Discovery は ID 指定で他人の投稿を取れないため、直近50件から探す。
+ */
+export async function findMediaByPermalink(
+  username: string,
+  permalink: string
+): Promise<{ ok: true; media: IgMedia } | { ok: false; error: string }> {
+  const token = process.env.INSTAGRAM_ACCESS_TOKEN;
+  const igId = process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID;
+  const version = process.env.INSTAGRAM_GRAPH_VERSION || "v27.0";
+  if (!token || !igId) return { ok: false, error: "INSTAGRAM_* 環境変数が未設定" };
+
+  const target = shortcodeFromPermalink(permalink);
+  if (!target) return { ok: false, error: "permalink の形式が不正" };
+
+  const fields = `business_discovery.username(${username}){media.limit(50){permalink,media_type,media_url,thumbnail_url,children{media_type,media_url}}}`;
+  const url =
+    `https://graph.facebook.com/${version}/${igId}` +
+    `?fields=${encodeURIComponent(fields)}&access_token=${encodeURIComponent(token)}`;
+  const res = await fetch(url, { cache: "no-store" });
+  const data = await res.json();
+  if (!res.ok || data.error) {
+    return { ok: false, error: data?.error?.message || `HTTP ${res.status}` };
+  }
+  const list = (data?.business_discovery?.media?.data ?? []) as Record<string, unknown>[];
+  const hit = list.find((m) => shortcodeFromPermalink(String(m.permalink)) === target);
+  if (!hit) return { ok: false, error: "直近50件の中に該当投稿が見つからない" };
+
+  const children = ((hit.children as { data?: Record<string, string>[] })?.data ?? []).map((c) => ({
+    media_type: c.media_type,
+    media_url: c.media_url,
+  }));
+  return {
+    ok: true,
+    media: {
+      permalink: String(hit.permalink),
+      media_type: String(hit.media_type),
+      media_url: hit.media_url as string | undefined,
+      thumbnail_url: hit.thumbnail_url as string | undefined,
+      children,
+    },
+  };
 }

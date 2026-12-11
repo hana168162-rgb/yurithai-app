@@ -1,7 +1,7 @@
 {
   "_comment": "YuriThai Instagram リード自動収集の内部設定。公開しない。ファン/メディアアカウントはリードのみ、公式アカウントで必ずクロスチェック。",
   "lead_accounts": {
-    "_comment": "ファン/メディアアカウント。候補検知にのみ使用。公開記事のソースとしては使わない。",
+    "_comment": "ニュース／ファンアカウント。候補検知にのみ使用。公開記事のソースとしては使わない。取得は /api/instagram/feed?group=leads（Graph API・無料）",
     "accounts": [
       "https://www.instagram.com/sawadeegl/",
       "https://www.instagram.com/lesbocine/",
@@ -18,7 +18,8 @@
       ],
       "Star Hunter Entertainment": [
         "https://www.instagram.com/starhunter_entertainment/",
-        "https://www.instagram.com/hgl3.5/"
+        "https://www.instagram.com/hgl3.5/",
+        "https://www.instagram.com/remaintheseries/"
       ],
       "GMMTV": [
         "https://www.instagram.com/gmmtv/"
@@ -58,7 +59,8 @@
       ],
       "Channel 3 / BEC World": [
         "https://www.instagram.com/ch3thailand/",
-        "https://www.instagram.com/lenamiu_ch3/"
+        "https://www.instagram.com/lenamiu_ch3/",
+        "https://www.instagram.com/mysugarlady_th/"
       ],
       "OPEN LABEL": [],
       "Motion Minds Entertainment": [],
@@ -70,7 +72,23 @@
         "https://www.instagram.com/mojo_muse_management/"
       ],
       "IDX Entertainment": [],
-      "VelCurve Studio": []
+      "VelCurve Studio": [],
+      "Fabel Entertainment": [
+        "https://www.instagram.com/fabel.entertainment/"
+      ],
+      "iQIYI Thailand": [
+        "https://www.instagram.com/iqiyithailand/"
+      ],
+      "Persona Entertainment": [
+        "https://www.instagram.com/persona_th_official/",
+        "https://www.instagram.com/starlightgirls.series/"
+      ],
+      "BDLMD": [
+        "https://www.instagram.com/bdlmd_official/"
+      ],
+      "Amarin TV": [
+        "https://www.instagram.com/amarintvhd/"
+      ]
     },
     "individual_agencies": {
       "_comment": "個人事務所。ペア/俳優ベースで管理。",
@@ -92,7 +110,14 @@
           "https://www.instagram.com/beckyentofficial/",
           "https://www.instagram.com/amarintvhd/"
         ],
-        "signals": ["Amarin", "2027", "ซีรีส์", "series", "FreenBecky", "romantic comedy"]
+        "signals": [
+          "Amarin",
+          "2027",
+          "ซีรีส์",
+          "series",
+          "FreenBecky",
+          "romantic comedy"
+        ]
       },
       {
         "title": "SomoPingping 新作GL（タイトル未発表 / K11D House）",
@@ -100,7 +125,14 @@
         "detected_via": "workshop start reported by sawadeegl (2026-11-19)",
         "check_accounts": [],
         "_note": "K11D House の公式アカウント未検証（@k11d_house は要実在確認）。確認後 check_accounts に追加",
-        "signals": ["K11D", "Somo", "Pingping", "workshop", "GL", "ซีรีส์"]
+        "signals": [
+          "K11D",
+          "Somo",
+          "Pingping",
+          "workshop",
+          "GL",
+          "ซีรีส์"
+        ]
       },
       {
         "title": "Arhoung × Zara 新作GL（WeTV Always More 2027 で発表見込み）",
@@ -108,7 +140,13 @@
         "detected_via": "Arhoung live, reported by sawadeegl (2026-11-21)",
         "check_accounts": [],
         "_note": "制作会社不明。2026-11-26 WeTV Always More 2027 の公式発表後に確認",
-        "signals": ["Arhoung", "Zara", "WeTV", "Always More", "2027"]
+        "signals": [
+          "Arhoung",
+          "Zara",
+          "WeTV",
+          "Always More",
+          "2027"
+        ]
       }
     ]
   },

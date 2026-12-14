@@ -2,10 +2,13 @@
 title: "LillyBelle 特集 — Harmony Secret のサブから主演へ、CHANGE2561 の昇格組"
 description: "Lilly Thongkham × Belle Kittavornsakul（LillyBelle）。CHANGE2561 が Harmony Secret のサブカップルから I Wanna Be Sup'tar の主演へと育てたペアの魅力と、LMSY に続く CHANGE2561 の育成戦略を解説します。"
 date: "2026-05-22"
+updated: "2026-12-14"
 category: "pair-feature"
 tags: ["LillyBelle", "Lilly", "Belle", "CHANGE2561", "Harmony Secret", "I Wanna Be Sup'tar"]
 cover_image: "/images/dramas/i-wanna-be-suptar.jpg"
 ---
+
+> **【追記 2026年12月14日】** 所属事務所の CHANGE2561 は、Lilly と Belle が**ペアとしての活動を終了**することを公式に発表しました。本人たちと事務所が話し合い、それぞれの今後のキャリアを考えたうえでの合意による決定とのことです。以下の本文は、ペアとして活動していた期間の内容です。（情報元: @changeartist.official）
 
 CHANGE2561 が LMSY に続いて送り出した**次世代ペア**——
 それが **[LillyBelle](/cast/lilly)**（Lilly × Belle）です。

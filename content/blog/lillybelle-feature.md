@@ -8,7 +8,7 @@ tags: ["LillyBelle", "Lilly", "Belle", "CHANGE2561", "Harmony Secret", "I Wanna 
 cover_image: "/images/dramas/i-wanna-be-suptar.jpg"
 ---
 
-> **【追記 2026年12月14日】** 所属事務所の CHANGE2561 は、Lilly と Belle が**ペアとしての活動を終了**することを公式に発表しました。本人たちと事務所が話し合い、それぞれの今後のキャリアを考えたうえでの合意による決定とのことです。以下の本文は、ペアとして活動していた期間の内容です。（情報元: @changeartist.official）
+> **【追記 2026年12月14日】** 所属事務所の CHANGE2561 は、Lilly と Belle が**ペアとしての活動を終了**することを公式に発表しました。本人たちと事務所が話し合い、それぞれの今後のキャリアを考えたうえでの合意による決定とのことです。詳しくは[ニュース記事](/blog/lillybelle-duo-conclusion-2026)をご覧ください。以下の本文は、ペアとして活動していた期間の内容です。（情報元: @changeartist.official）
 
 CHANGE2561 が LMSY に続いて送り出した**次世代ペア**——
 それが **[LillyBelle](/cast/lilly)**（Lilly × Belle）です。

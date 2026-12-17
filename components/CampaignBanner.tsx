@@ -27,6 +27,11 @@ type Banner = {
    * 未指定の外部リンクは広告扱い（rel="sponsored noopener noreferrer"）。
    */
   rel?: "partner";
+  /**
+   * 画像バナー。指定するとテキスト・アイコン・グラデーションの代わりに画像を表示。
+   * desktop: md 以上で表示する横長画像 / mobile: md 未満で表示する画像（省略時は desktop）
+   */
+  image?: { desktop: string; mobile?: string; alt: string };
 };
 
 const banners = bannersData as Banner[];
@@ -168,8 +173,21 @@ export function CampaignBanner() {
                 wasSwiped.current = false;
               }
             };
-            const linkClassName = `shrink-0 w-full bg-gradient-to-r ${b.bg} ${b.fg} px-5 md:px-7 py-3.5 md:py-5 flex items-center gap-3.5 md:gap-4 cursor-pointer hover:opacity-95`;
-            const inner = (
+            const linkClassName = b.image
+              ? "shrink-0 w-full block cursor-pointer hover:opacity-95"
+              : `shrink-0 w-full bg-gradient-to-r ${b.bg} ${b.fg} px-5 md:px-7 py-3.5 md:py-5 flex items-center gap-3.5 md:gap-4 cursor-pointer hover:opacity-95`;
+            const inner = b.image ? (
+              <picture>
+                <source media="(min-width: 768px)" srcSet={b.image.desktop} />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={b.image.mobile ?? b.image.desktop}
+                  alt={b.image.alt}
+                  draggable={false}
+                  className="block w-full h-auto"
+                />
+              </picture>
+            ) : (
               <>
                 {b.icon && (
                   <div className="text-2xl md:text-3xl shrink-0" aria-hidden>

@@ -10,7 +10,12 @@
     "bg": "from-yuri-pink to-yuri-lilac",
     "fg": "text-yuri-ink",
     "icon": "📅",
-    "iconSrc": "/images/banners/oshithai-icon.png"
+    "iconSrc": "/images/banners/oshithai-icon.png",
+    "image": {
+      "desktop": "/images/banners/oshithai-wide.png",
+      "mobile": "/images/banners/oshithai-mobile.png",
+      "alt": "推しタイ OshiThai — タイGL・BL俳優の推し活アプリ。誕生日も予定もまとめて。無料で見る"
+    }
   },
   {
     "id": "aff-tripcom",

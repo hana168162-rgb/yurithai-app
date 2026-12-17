@@ -32,6 +32,8 @@ type Banner = {
    * desktop: md 以上で表示する横長画像 / mobile: md 未満で表示する画像（省略時は desktop）
    */
   image?: { desktop: string; mobile?: string; alt: string };
+  /** 絵文字の代わりに表示するアイコン画像（アプリアイコンなど） */
+  iconSrc?: string;
 };
 
 const banners = bannersData as Banner[];
@@ -189,7 +191,16 @@ export function CampaignBanner() {
               </picture>
             ) : (
               <>
-                {b.icon && (
+                {b.iconSrc ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={b.iconSrc}
+                    alt=""
+                    aria-hidden
+                    draggable={false}
+                    className="w-9 h-9 md:w-11 md:h-11 rounded-[22%] shrink-0 shadow-sm ring-2 ring-white/80"
+                  />
+                ) : b.icon && (
                   <div className="text-2xl md:text-3xl shrink-0" aria-hidden>
                     {b.icon}
                   </div>

@@ -2785,8 +2785,8 @@
   {
     "id": "pimji",
     "name_ja": "ピムジ",
-    "name_en": "Pimji Pimpijira",
-    "real_name": "Pimpijira \"Pimji\"",
+    "name_en": "Pimji Pimjira",
+    "real_name": "Pimjira Jaroenlak",
     "birth_date": null,
     "age": null,
     "nationality": "Thai",
@@ -2796,16 +2796,16 @@
     ],
     "agency": "Studio Wabi Sabi",
     "instagram": null,
-    "notes": "PimjiPineare ペアの Pimji。Studio Wabi Sabi 作品 Built in Love（2026-10-21 プレミア）で主演。詳細は続報待ち。",
+    "notes": "PimjiPineare ペアの Pimji。Studio Wabi Sabi 作品 Built in Love（2026-10-21 プレミア）で主演（役名 Soul）。",
     "pair_names": [
       "PimjiPineare"
     ]
   },
   {
-    "id": "payar",
-    "name_ja": "パヤー",
-    "name_en": "Payar Panyin",
-    "real_name": "Panyin \"Payar\"",
+    "id": "pineare",
+    "name_ja": "パイアー",
+    "name_en": "Pineare Pannin",
+    "real_name": "Pannin Charnmanoon",
     "birth_date": null,
     "age": null,
     "nationality": "Thai",
@@ -2815,7 +2815,7 @@
     ],
     "agency": "Studio Wabi Sabi",
     "instagram": null,
-    "notes": "PimjiPineare ペアの Payar（別名 Pineare）。Built in Love（2026-10-21 プレミア）で主演。詳細は続報待ち。",
+    "notes": "PimjiPineare ペアの Pineare。Built in Love（2026-10-21 プレミア）で主演（役名 Xinxin）。",
     "pair_names": [
       "PimjiPineare"
     ]
@@ -2824,7 +2824,7 @@
     "id": "jara",
     "name_ja": "ジャラ",
     "name_en": "Jara Jennifer",
-    "real_name": "Jennifer \"Jara\"",
+    "real_name": "Jennifer Roberts",
     "birth_date": null,
     "age": null,
     "nationality": "Thai",
@@ -2842,8 +2842,8 @@
   {
     "id": "jennie-narumol",
     "name_ja": "ジェニー",
-    "name_en": "Jenny Narumol",
-    "real_name": "Narumol \"Jenny\"",
+    "name_en": "Jennie Naruemon",
+    "real_name": "Naruemon Khampan",
     "birth_date": null,
     "age": null,
     "nationality": "Thai",
@@ -2853,7 +2853,7 @@
     ],
     "agency": "Studio Wabi Sabi",
     "instagram": null,
-    "notes": "JaraJennie ペアの Jenny。Built in Love（2026-10-21 プレミア）で主演。詳細は続報待ち。",
+    "notes": "JaraJennie ペアの Jennie。Built in Love（2026-10-21 プレミア）に出演（役名 Mim）。",
     "pair_names": [
       "JaraJennie"
     ]

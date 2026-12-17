@@ -37,6 +37,11 @@ const nextConfig = {
         destination: "/dramas/rental-love-lab",
         permanent: true,
       },
+      {
+        source: "/cast/payar",
+        destination: "/cast/pineare",
+        permanent: true,
+      },
     ];
   },
 };

@@ -176,7 +176,8 @@ export function CampaignBanner() {
               }
             };
             const linkClassName = b.image
-              ? "shrink-0 w-full block cursor-pointer hover:opacity-95"
+              ? // PC は画像を中央に小さめ（最大600px）に置き、左右は淡いグラデーションで埋める。スマホは幅いっぱい
+                `shrink-0 w-full block cursor-pointer hover:opacity-95 md:bg-gradient-to-r md:from-yuri-pink md:to-yuri-lilac md:py-1.5`
               : `shrink-0 w-full bg-gradient-to-r ${b.bg} ${b.fg} px-5 md:px-7 py-3.5 md:py-5 flex items-center gap-3.5 md:gap-4 cursor-pointer hover:opacity-95`;
             const inner = b.image ? (
               <picture>
@@ -186,7 +187,7 @@ export function CampaignBanner() {
                   src={b.image.mobile ?? b.image.desktop}
                   alt={b.image.alt}
                   draggable={false}
-                  className="block w-full h-auto"
+                  className="block w-full h-auto md:max-w-[600px] md:mx-auto md:rounded-xl md:shadow-sm"
                 />
               </picture>
             ) : (

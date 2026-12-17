@@ -142,7 +142,7 @@ export function CampaignBanner() {
 
   return (
     <div
-      className="mx-auto max-w-6xl px-4 md:px-6 mt-3 md:mt-4"
+      className="w-full mx-auto max-w-6xl px-4 md:px-6 mt-3 md:mt-4"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >

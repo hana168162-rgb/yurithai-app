@@ -21,6 +21,12 @@ type Banner = {
    * （href が "http..." で始まる場合は自動的に外部扱い）
    */
   external?: boolean;
+  /**
+   * "partner" = 相互リンク（金銭のやり取りなし）。rel="noopener" のみで
+   * レンダリングし、検索エンジンにも通常のリンクとして評価させる。
+   * 未指定の外部リンクは広告扱い（rel="sponsored noopener noreferrer"）。
+   */
+  rel?: "partner";
 };
 
 const banners = bannersData as Banner[];
@@ -195,7 +201,7 @@ export function CampaignBanner() {
                   draggable={false}
                   onClick={onClickGuard}
                   target="_blank"
-                  rel="sponsored noopener noreferrer"
+                  rel={b.rel === "partner" ? "noopener" : "sponsored noopener noreferrer"}
                   className={linkClassName}
                 >
                   {inner}

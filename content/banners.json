@@ -1,5 +1,17 @@
 [
   {
+    "id": "partner-oshithai",
+    "title": "推しタイ｜タイの推しの情報は、ぜんぶここに",
+    "subtitle": "推しのSNS・事務所の発表をまとめて、予定を自動でカレンダーへ",
+    "cta": "推しタイを見る",
+    "href": "https://www.oshithai.net/",
+    "external": true,
+    "rel": "partner",
+    "bg": "from-yuri-pink to-yuri-lilac",
+    "fg": "text-yuri-ink",
+    "icon": "📅"
+  },
+  {
     "id": "aff-tripcom",
     "title": "推しに会いに、バンコクへ ✈",
     "subtitle": "航空券＋ホテルを Trip.com で検索｜PR",

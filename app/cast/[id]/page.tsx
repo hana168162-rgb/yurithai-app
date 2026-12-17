@@ -7,6 +7,7 @@ import {
   getDramasForActress,
 } from "@/lib/content";
 import { JsonLd, buildPersonJsonLd, buildBreadcrumbJsonLd } from "@/components/JsonLd";
+import oshithaiLinks from "@/content/oshithai-links.json";
 import { gradientForSlug, nationalityFlags, agencyBadgeStyle } from "@/lib/style";
 
 // 出演作品のステータスを最新化するため、1時間ごとに再生成
@@ -243,6 +244,27 @@ export default function ActressDetailPage({
           </a>
         )}
       </header>
+
+      {/* 姉妹アプリ 推しタイ（相互リンク・広告ではない） */}
+      {(oshithaiLinks as Record<string, string>)[actress.id] && (
+        <a
+          href={`${(oshithaiLinks as Record<string, string>)[actress.id]}?utm_source=yurithai&utm_medium=referral&utm_campaign=cast`}
+          target="_blank"
+          rel="noopener"
+          className="flex items-center gap-3 mb-8 p-4 rounded-2xl bg-gradient-to-r from-yuri-pink to-yuri-lilac border border-yuri-edge hover:opacity-90 transition-opacity"
+        >
+          <span aria-hidden className="text-2xl">📅</span>
+          <span className="flex-1">
+            <span className="block text-sm font-medium text-yuri-navy">
+              {actress.name_en}の予定や誕生日を「推しタイ」でまとめてチェック
+            </span>
+            <span className="block text-[11px] text-yuri-muted mt-0.5">
+              タイの推しのSNS・事務所の発表をひとつにまとめるアプリ
+            </span>
+          </span>
+          <span aria-hidden className="text-yuri-navy">→</span>
+        </a>
+      )}
 
       {/* 出演作品 */}
       <section>

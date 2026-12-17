@@ -280,5 +280,30 @@
         ]
       }
     ]
+  },
+  {
+    "id": 222,
+    "slug": "hak-na-my-boss",
+    "title_ja": "Hak Na My Boss",
+    "title_en": "My Boss I Love You",
+    "title_th": "ฮักนะ My Boss",
+    "production": "S Class Entertainment",
+    "cast_pair": "Diana Flipo × Yoshi Rinrada Thurapan（DianaYoshi）",
+    "status": "airing",
+    "synopsis": "輸出入会社の社長 Chama は事業の成功で女性起業家賞を何度も受賞してきた敏腕。会社拡大に伴って増員する中、経理部に応募してきた新卒の Nilmookda と出会い、一目惚れ。花束、ポストイット、差し入れの果物で猛アタックを始めるが、Nilmookda は意図がわからず「誰かに見張られている」とパニック状態に。善意のはずなのに自信を失っていく Chama──オフィスもののスイートロマコメ。",
+    "note": "S Class Entertainment 制作 / **同社初の GL シリーズ** / 監督: **Golf Tanwarin Sukkhapisit**（タイ初のトランスジェンダー国会議員を務めた LGBTQ+ 映画の名匠）/ 原作: Chao Planoy（เจ้าปลาน้อย）の Web 小説『I Love You แปลว่าฉันรักเธอ』/ Diana Flipo（タイ・フランス系・ベテラン女優）= Chama（女社長）役、Yoshi Rinrada Thurapan（Miss Tiffany's Universe 2017 優勝者・トランス女優）= Nilmookda（新入社員）役 / サブ: Patcha Patchaploy Rueandaluang / オフィス・職場ロマンス×コメディ / 放送: Channel 3 系 3Plus にて毎週土曜 22:30（2026-12-14 時点で EP3 まで放送済み、初回放送日は公式未記載）/ ハッシュタグ #HakNaMyBoss #ฮักนะMyBoss / 情報元: @ch3thailand",
+    "cover_image": "/images/dramas/hak-na-my-boss.jpg",
+    "cover_credit": null,
+    "youtube_teaser": "https://youtu.be/uXpZBnvfVj8",
+    "streaming": [
+      {
+        "platform": "3Plus（Channel 3）",
+        "url": "https://ch3plus.com/",
+        "note": "毎週土曜 22:30"
+      }
+    ],
+    "start_date": null,
+    "end_date": null,
+    "episodes": null
   }
 ]

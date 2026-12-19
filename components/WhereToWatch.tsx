@@ -33,15 +33,9 @@ export function WhereToWatch({
   streaming: StreamingLink[] | undefined;
   fallbackNote?: string | null;
 }) {
+  // 配信先が無い場合は何も表示しない（「準備中」等の不確定な表示はしない方針）
   if (!streaming || streaming.length === 0) {
-    return (
-      <div className="bg-yuri-surface border border-yuri-edge rounded-lg p-4 text-sm text-yuri-muted">
-        配信先情報は準備中です。
-        {fallbackNote && (
-          <p className="mt-2 text-xs text-yuri-ink/70">{fallbackNote}</p>
-        )}
-      </div>
-    );
+    return null;
   }
 
   const hasRestricted = streaming.some((s) => isRestricted(s.note));

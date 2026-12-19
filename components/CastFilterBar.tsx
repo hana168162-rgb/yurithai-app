@@ -136,16 +136,12 @@ export function CastFilterBar({ pairs }: { pairs: CastPairEntry[] }) {
                 </p>
               </div>
 
-              {p.actresses.length > 0 ? (
+              {p.actresses.length > 0 && (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {p.actresses.map((a) => (
                     <ActressProfile key={a.id} actress={a} />
                   ))}
                 </div>
-              ) : (
-                <p className="text-xs text-yuri-muted italic">
-                  個別プロフィールは準備中
-                </p>
               )}
             </section>
           ))}

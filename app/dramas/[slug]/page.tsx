@@ -427,7 +427,7 @@ export default function DramaDetailPage({
         )}
 
         {/* 3. Where-to-watch — mobile: order-3 / PC: order-6。配信先が無い作品はセクションごと出さない */}
-        {streamingLinks.length > 0 && (
+        {(streamingLinks?.length ?? 0) > 0 && (
         <section className="order-3 md:order-6 mb-8">
           <h2 className="text-base font-medium text-yuri-navy mb-3">
             どこで見れる？

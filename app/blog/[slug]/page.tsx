@@ -24,6 +24,12 @@ export function generateMetadata({
   const post = getBlogPostBySlug(params.slug);
   if (!post) return { title: "記事が見つかりません" };
 
+  const image = post.cover_image
+    ? post.cover_image.startsWith("http")
+      ? post.cover_image
+      : `${SITE_URL}${post.cover_image}`
+    : undefined;
+
   return {
     title: post.title,
     description: post.description,
@@ -36,11 +42,14 @@ export function generateMetadata({
       type: "article",
       siteName: "YuriThai",
       publishedTime: post.date,
+      ...(post.updated ? { modifiedTime: post.updated } : {}),
+      ...(image ? { images: [{ url: image, alt: post.title }] } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
+      ...(image ? { images: [image] } : {}),
     },
   };
 }
@@ -55,14 +64,24 @@ function buildArticleJsonLd(post: {
   title: string;
   description: string;
   date: string;
+  updated: string | null;
   slug: string;
+  cover_image: string | null;
 }) {
+  const image = post.cover_image
+    ? post.cover_image.startsWith("http")
+      ? post.cover_image
+      : `${SITE_URL}${post.cover_image}`
+    : undefined;
   return {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated || post.date,
+    ...(image ? { image: [image] } : {}),
+    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
     author: { "@type": "Organization", name: "YuriThai" },
     publisher: { "@type": "Organization", name: "YuriThai" },
     url: `${SITE_URL}/blog/${post.slug}`,

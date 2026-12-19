@@ -29,8 +29,10 @@ export function buildTVSeriesJsonLd({ drama, actresses }: TVSeriesData) {
     genre: ["GL", "百合", "タイドラマ"],
   };
 
-  if (fullDrama?.synopsis) {
-    data.description = fullDrama.synopsis;
+  const synopsis =
+    fullDrama?.synopsis ?? ("synopsis" in drama ? (drama.synopsis as string | undefined) : undefined);
+  if (synopsis) {
+    data.description = synopsis;
   }
   if (drama.production) {
     data.productionCompany = {
@@ -38,11 +40,21 @@ export function buildTVSeriesJsonLd({ drama, actresses }: TVSeriesData) {
       name: drama.production,
     };
   }
-  if (fullDrama?.year) {
-    data.datePublished = `${fullDrama.year}-01-01`;
+  // 放送開始日が分かれば日付、完結作品で年だけ分かる場合は年のみ（架空の 1月1日 は入れない）
+  const startDate =
+    ("start_date" in drama ? (drama.start_date as string | null | undefined) : null) ??
+    (fullDrama?.year ? String(fullDrama.year) : null);
+  if (startDate) {
+    data.startDate = startDate;
   }
-  if (fullDrama?.episodes) {
-    data.numberOfEpisodes = fullDrama.episodes;
+  const endDate = "end_date" in drama ? (drama.end_date as string | null | undefined) : null;
+  if (endDate) {
+    data.endDate = endDate;
+  }
+  const episodes =
+    fullDrama?.episodes ?? ("episodes" in drama ? (drama.episodes as number | null | undefined) : null);
+  if (episodes) {
+    data.numberOfEpisodes = episodes;
   }
   if (drama.cover_image) {
     data.image = drama.cover_image.startsWith("http")
@@ -54,9 +66,8 @@ export function buildTVSeriesJsonLd({ drama, actresses }: TVSeriesData) {
       "@type": "Person",
       name: a.real_name,
       alternateName: [a.name_en, a.name_ja],
-      url: a.instagram
-        ? `https://instagram.com/${a.instagram}`
-        : undefined,
+      url: `${SITE_URL}/cast/${a.id}`,
+      sameAs: a.instagram ? [`https://www.instagram.com/${a.instagram}`] : undefined,
     }));
   }
 

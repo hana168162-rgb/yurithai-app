@@ -1,4 +1,5 @@
 import {
+import { siteStats } from "@/lib/stats";
   dramas,
   actresses,
   getRecentlyEndedWatching,
@@ -10,9 +11,9 @@ import { DramaFilterBar } from "@/components/DramaFilterBar";
 export const revalidate = 3600;
 
 export const metadata = {
-  title: "タイGLドラマ完結作品一覧｜23作品の配信先・レビュー",
+  title: `タイGLドラマ完結作品一覧｜${siteStats.completed}作品以上の配信先・レビュー`,
   description:
-    "完結したタイGLドラマを一覧で網羅。GAP / The Loyal Pin / Pluto / 23.5 / The Secret of Us / Affair / Mate / Love Design / Harmony Secret / My Safe Zone など23作品の作品情報・配信先・レビュー・出演ペアを日本語で。タイGL初心者から既存ファンまで使えるタイ百合ドラマのリファレンス。",
+    `完結したタイGLドラマを一覧で網羅。GAP / The Loyal Pin / Pluto / 23.5 / The Secret of Us / Affair / Mate / Love Design / Harmony Secret / My Safe Zone など${siteStats.completed}作品以上の作品情報・配信先・レビュー・出演ペアを日本語で。タイGL初心者から既存ファンまで使えるタイ百合ドラマのリファレンス。`,
   keywords: [
     "タイGL",
     "タイGLドラマ",
@@ -90,7 +91,7 @@ export default function DramasPage() {
           タイGLドラマ完結作品
         </h1>
         <p className="text-sm text-yuri-muted mt-1">
-          タイで制作された百合ドラマの完結作品23本を一覧で
+          タイで制作された百合ドラマの完結作品{siteStats.completed}本以上を一覧で
         </p>
       </header>
 

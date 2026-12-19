@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { siteStats, siteStatsSentence } from "@/lib/stats";
 import { OPERATOR } from "@/lib/operator";
 
 export const metadata = {
   title: "YuriThai（ユリタイ）について｜運営者情報",
   description:
-    "YuriThai（ユリタイ／ゆりたい）は、タイGL（タイ百合ドラマ）を日本語でまとめた専門情報サイト。作品レビュー・配信先・女優プロフィール・ペア解説・おすすめ診断・聖地巡礼・ファンミ情報まで網羅。完結作品23本、放送中6本、公開予定12本以上、ブログ記事75本超を掲載中。運営者情報、広告掲載ポリシーもこちらから。",
+    `YuriThai（ユリタイ／ゆりたい）は、タイGL（タイ百合ドラマ）を日本語でまとめた専門情報サイト。作品レビュー・配信先・女優プロフィール・ペア解説・おすすめ診断・聖地巡礼・ファンミ情報まで網羅。${siteStatsSentence}運営者情報、広告掲載ポリシーもこちらから。`,
   keywords: [
     "YuriThai",
     "ユリタイ",
@@ -43,35 +44,35 @@ export default function AboutPage() {
             href="/dramas"
             className="text-yuri-rose hover:opacity-80 underline"
           >
-            完結作品23本
+            完結作品{siteStats.completed}本以上
           </Link>
           、
           <Link
             href="/dramas/airing"
             className="text-yuri-rose hover:opacity-80 underline"
           >
-            放送中6本
+            放送中の作品
           </Link>
           、
           <Link
             href="/dramas/upcoming"
             className="text-yuri-rose hover:opacity-80 underline"
           >
-            公開予定12本以上
+            公開予定{siteStats.upcoming}本以上
           </Link>
           、
           <Link
             href="/cast"
             className="text-yuri-rose hover:opacity-80 underline"
           >
-            女優プロフィール
+            女優プロフィール{siteStats.actresses}人以上
           </Link>
           、
           <Link
             href="/blog"
             className="text-yuri-rose hover:opacity-80 underline"
           >
-            特集記事75本超
+            特集記事{siteStats.blog}本以上
           </Link>
           に渡ります。タイGL作品の選び方に迷ったら
           <Link

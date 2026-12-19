@@ -57,17 +57,38 @@ export function generateMetadata({
   // SEO: タイトルに「タイGL」を前置きしてジャンル検索からの流入を狙う。
   // layout.tsx の template が "%s ｜ YuriThai（ユリタイ）" を付けるので、
   // ここでブランド名は持たない。最終出力例:
-  // "Pluto（Pluto）｜配信先・キャスト・レビュー｜タイGLドラマ ｜ YuriThai（ユリタイ）"
-  const title = `${drama.title_ja}（${drama.title_en}）｜配信先・キャスト・レビュー｜タイGLドラマ`;
+  // "Pluto｜配信先・キャスト・レビュー｜タイGLドラマ ｜ YuriThai（ユリタイ）"
+  // 英題が邦題と同じ場合は重複させない（例: 「Pluto（Pluto）」を避ける）
+  const nameLabel =
+    drama.title_en && drama.title_en !== drama.title_ja
+      ? `${drama.title_ja}（${drama.title_en}）`
+      : drama.title_ja;
+  // ステータスに合わせて検索されやすい語を変える
+  //   公開予定 → 「放送日」で探されることが多い / 放送中 → 「配信」「何話」/ 完結 → 「レビュー」
+  const titleSuffix =
+    drama.status === "upcoming"
+      ? "放送日・キャスト・最新情報"
+      : drama.status === "airing"
+      ? "放送日程・配信先・キャスト"
+      : "配信先・キャスト・レビュー";
+  const title = `${nameLabel}｜${titleSuffix}｜タイGLドラマ`;
 
   // description は冒頭で「タイGL」とブランド名を再露出させたうえで、
   // synopsis があればそれを後置し、最後にメタ情報（主演ペア）を必ず添える。
-  const synopsisSnippet = full?.synopsis ? full.synopsis.slice(0, 110) : "";
+  const rawSynopsis =
+    full?.synopsis ?? ("synopsis" in drama ? (drama.synopsis as string | undefined) : undefined);
+  const synopsisSnippet = rawSynopsis ? rawSynopsis.replace(/\s+/g, " ").slice(0, 110) : "";
   const castSuffix = drama.cast_pair ? `主演: ${drama.cast_pair}。` : "";
   const description =
     `タイGLドラマ「${drama.title_ja}」${
-      drama.title_en ? `（${drama.title_en}）` : ""
-    }の作品情報・あらすじ・配信先・出演ペア・レビューを日本語で。${castSuffix}${synopsisSnippet}`.slice(
+      drama.title_en && drama.title_en !== drama.title_ja ? `（${drama.title_en}）` : ""
+    }の${
+      drama.status === "upcoming"
+        ? "放送日・キャスト・あらすじなど最新情報"
+        : drama.status === "airing"
+        ? "放送日程・配信先・あらすじ・出演ペア"
+        : "作品情報・あらすじ・配信先・出演ペア・レビュー"
+    }を日本語で。${castSuffix}${synopsisSnippet}`.slice(
       0,
       300,
     );

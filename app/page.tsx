@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteStatsSentence } from "@/lib/stats";
 import {
   getCurrentPickup,
   getFeaturedCompletedDramas,
@@ -24,7 +25,7 @@ const HOME_FAQ = [
   {
     question: "YuriThai（ユリタイ）とはどんなサイトですか？",
     answer:
-      "YuriThai（ユリタイ／ゆりたい）は、タイGL（タイ百合ドラマ）を日本語でまとめたファン向け情報サイトです。作品レビュー・配信先・女優プロフィール・ペア解説・おすすめ診断・聖地巡礼・ファンミ情報を網羅しています。完結作品23本、放送中6本、公開予定12本以上、ブログ記事75本超を掲載中です。",
+      `YuriThai（ユリタイ／ゆりたい）は、タイGL（タイ百合ドラマ）を日本語でまとめたファン向け情報サイトです。作品レビュー・配信先・女優プロフィール・ペア解説・おすすめ診断・聖地巡礼・ファンミ情報を網羅しています。${siteStatsSentence}`,
   },
   {
     question: "タイGLとは何ですか？",

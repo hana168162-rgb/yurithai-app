@@ -120,13 +120,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // 作品詳細ページ（完結 + 放送中 + 公開予定）
+  // lastModified は実際の更新日が分からないので付けない（毎回「今」を入れると Google に無視されるため）
   const dramaPages: MetadataRoute.Sitemap = [
     ...dramas,
     ...watching,
     ...upcoming,
   ].map((d) => ({
     url: `${SITE_URL}/dramas/${d.slug}`,
-    lastModified: now,
     changeFrequency:
       d.status === "airing"
         ? ("daily" as const)
@@ -140,7 +140,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 女優個別ページ
   const actressPages: MetadataRoute.Sitemap = actresses.map((a) => ({
     url: `${SITE_URL}/cast/${a.id}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));
@@ -148,7 +147,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // タグ個別ページ
   const tagPages: MetadataRoute.Sitemap = allTagSlugs().map((slug) => ({
     url: `${SITE_URL}/tags/${slug}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));
@@ -166,7 +164,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ブログ記事
   const blogPages: MetadataRoute.Sitemap = getAllBlogPosts().map((post) => ({
     url: `${SITE_URL}/blog/${post.slug}`,
-    lastModified: new Date(post.date),
+    lastModified: new Date(post.updated || post.date),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));

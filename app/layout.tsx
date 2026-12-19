@@ -1,4 +1,5 @@
 import "./globals.css";
+import { siteStatsSentence } from "@/lib/stats";
 import type { Metadata } from "next";
 import {
   Plus_Jakarta_Sans,
@@ -65,7 +66,7 @@ export const metadata: Metadata = {
     template: "%s ｜ YuriThai（ユリタイ）",
   },
   description:
-    "YuriThai（ユリタイ）は、タイGL（タイ百合ドラマ）を日本語でまとめた情報サイト。タイGLの作品レビュー・配信先・女優プロフィール・ペア解説・おすすめ診断・聖地巡礼・ファンミ情報まで網羅。完結作品23本、放送中6本、公開予定12本以上、ブログ75本超を掲載中。",
+    `YuriThai（ユリタイ）は、タイGL（タイ百合ドラマ）を日本語でまとめた情報サイト。タイGLの作品レビュー・配信先・女優プロフィール・ペア解説・おすすめ診断・聖地巡礼・ファンミ情報まで網羅。${siteStatsSentence}`,
   keywords: [
     // 主要キーワード（ブランド + 一般語）
     "YuriThai",

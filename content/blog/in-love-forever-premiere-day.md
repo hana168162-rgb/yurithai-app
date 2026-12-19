@@ -35,7 +35,7 @@ cover_image: "/images/dramas/in-love-forever.jpg"
 - 視聴前に [VPN とタイGL](/guide/vpn) のガイドで設定を済ませておくとスムーズ
 
 ### B. 翌日以降で OK の場合
-- **Netflix 日本**での見逃し配信に期待（前作 *Only You* は数日遅れで日本 Netflix に配信された実績あり。本作も配信される可能性が高いが、**6/19 時点で公式アナウンスはまだ未確認**）
+- **Netflix 日本**での見逃し配信に期待
 - 確実な状況は本サイトの [作品ページ「どこで見れる？」](/dramas/in-love-forever)で随時更新します
 
 ### C. ハイライト・反応だけ追いたい場合

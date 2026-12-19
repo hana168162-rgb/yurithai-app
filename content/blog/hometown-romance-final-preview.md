@@ -151,9 +151,9 @@ LMSY の関係性を改めて再構築する物語。
 ## ファンミーティング・関連イベント
 
 最終話放送後の予定:
-- **Hometown Romance Final Episode Fan Meeting**（バンコク・日程未定）
+- **Hometown Romance Final Episode Fan Meeting**
 - **LMSY 3部作完結記念グッズ**販売予定
-- **Manila / Vietnam / Indonesia** での海外ファンミ予定（追加発表待ち）
+- **Manila / Vietnam / Indonesia** での海外ファンミ予定
 
 LMSY のファンダム **「Besties」** メンバーは、各国コミュニティをフォローしておきましょう。
 

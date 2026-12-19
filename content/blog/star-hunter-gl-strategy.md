@@ -84,7 +84,6 @@ YuriThaiに登録されている**Star Hunter Entertainment所属の女優**は�
 
 - **Love Senior**: GMM 25 (TV) + WeTV (配信)
 - **My Only Sunshine**: iQIYI Original
-- **Hidden Heart**: 配信先未確定（YouTube・WeTV・iQIYIいずれか想定）
 - **Khom Khlang**: Star Hunter公式YouTube + 配信プラットフォーム
 
 特定プラットフォームに依存せず、作品ごとに最適な配信先を選ぶ柔軟性。これも他事務所にない強みだ。

@@ -115,9 +115,10 @@ cover_image: "/images/dramas/pls-love.jpg"
 
 ---
 
-## その先の 4 本（プレミア日未確定）
+## その先の 4 本
 
-9 月の 4 プレミアに続いて、**放送日は未確定だが座組が確定している作品**も控えています：
+9 月の 4 プレミアに続いて、**座組が確定している作品**も控えています：
+
 
 - **[Love Me to Hurt Me](/dramas/upcoming)** ── Channel 3 の TanYuyu 主演 GL、公式パイロット公開済み（[https://youtu.be/qawbKsGSPEE](https://youtu.be/qawbKsGSPEE)）
 - **[Love In Bloom](/dramas/upcoming)** ── Monomax Original の TungpangJessie 再共演（[Heart Code](/dramas/heart-code) 以来）、花屋を舞台

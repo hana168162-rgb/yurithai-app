@@ -26,9 +26,9 @@ cover_image: "/images/dramas/ai-girl.jpg"
 | **2026-08-12** 🔜 | [AI Girl](/dramas/ai-girl) | MayyuChanya | Me Mind Y | 7 |
 | **2026-08-29** 🔜 | [The Fire](/dramas/the-fire) | NamneungNoey | North Star Entertainment | 8 |
 | **2026-09-03** 🔜 | [My Lady's Bodyguard](/dramas/my-ladys-bodyguard) | OrmFolk | Kongthup's Production | 11 |
-| **未定** ⏳ | [In Love Forever](/dramas/in-love-forever) | LingOrm | BEC World Originals / Channel 3 | 未発表 |
+| — | [In Love Forever](/dramas/in-love-forever) | LingOrm | BEC World Originals / Channel 3 | — |
 
-✅ = 完結済み ／ 🔜 = 完結近し ／ ⏳ = 完結日未発表
+✅ = 完結済み ／ 🔜 = 完結近し
 
 ---
 
@@ -72,13 +72,13 @@ Me Mind Y の GL シリーズ **"More Than Her Project"** の第 2 弾。**Mayyu
 
 ---
 
-## 進行中・完結未定：気長に伴走
+## 進行中：気長に伴走
 
-### [In Love Forever](/dramas/in-love-forever) ── LingOrm 再結成（2026-06-19〜未定）
+### [In Love Forever](/dramas/in-love-forever) ── LingOrm 再結成
 
 BEC World Originals × Channel 3。**LingLing = ラン（弁護士）× Orm = ニーン（Gen-Z 相続人）**。原作は reallyb 著『วาดฝันวันวิวาห์』（web novel）。
 
-**LingOrm Channel 3 第 3 作**という位置づけで、放送は毎週金曜。話数・完結日は現時点で公式未発表なので、**残り話数を数えず、毎週の楽しみとして伴走**するのが吉。
+**LingOrm Channel 3 第 3 作**という位置づけで、放送は毎週金曜。
 
 ---
 
@@ -106,7 +106,7 @@ BEC World Originals × Channel 3。**LingLing = ラン（弁護士）× Orm = �
 4 Elements シリーズ、CHANGE2561 の若手ペア主演、Me Mind Y の More Than Her Project ── いずれも 5〜6 月に放送開始した作品が、8〜9 月に完結を迎える巡り合わせ。
 
 **② 秋（Q4）の PLS Love・Moonshadow などに向けた"空白づくり"**  
-[PLS Love（LenaMiu 再結成）](/blog/pls-love-preview) や **Moonshadow（EmiBonnie）** など、下半期の主力候補は具体日程未発表ですが、**Q4 開始想定**が多い。夏の完結ラッシュはその**編成前哨戦**とも読めます。
+夏の完結ラッシュはその**編成前哨戦**とも読めます。
 
 **③ 8-9 月は Netflix / iQIYI 等の四半期改編とも重なりやすい**  
 グローバル配信プラットフォームの改編サイクルに合わせて、タイ現地の完結タイミングも調整されている可能性があります。

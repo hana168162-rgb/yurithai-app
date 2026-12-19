@@ -9,9 +9,10 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 タイGL は 2026 年下半期、**予告解禁ラッシュ**の真っ最中です。
 
-7 月に入ってからのわずか数週間で、**放送直前作の最新ティーザー**から、**放送日未定の話題作の Official Pilot**、そして**まだ workshop 段階だが公式ビジュアル公開**まで、注目作の映像が一気に出揃いました。
 
-この記事では、直近で予告が追加・更新された **5 作品** を、**放送スタートまでの近さ順**に紹介します。名前は聞いたことがあっても本編未確認、という作品を一気にキャッチアップするためのガイドとしてお使いください。
+7 月に入ってからのわずか数週間で、**放送直前作の最新ティーザー**から、**話題作の Official Pilot**、そして**まだ workshop 段階だが公式ビジュアル公開**まで、注目作の映像が一気に出揃いました。
+
+この記事では、直近で予告が追加・更新された **5 作品** を、**放送スタートまでの近さ順**に紹介します。
 
 > ※ 同時期に予告解禁された **[PLS Love](/blog/pls-love-preview)**（LenaMiu 再共演）と **[Always Remember](/blog/always-remember-preview)**（Grace Budsarin 復帰作）は、それぞれ **単体特集**にまとめています。合わせてどうぞ。
 
@@ -27,7 +28,6 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 - 🔗 予告編（最新版）：[https://youtu.be/U2ozG4r_HZw](https://youtu.be/U2ozG4r_HZw)
 - 📅 放送期間：2026 年 7 月 11 日 〜 8 月 29 日（毎週土曜）
-- 🌏 配信：公式未発表
 
 **注目ポイント**：シリーズを通じたモチーフ「炎＝激情」がどう描かれるか。Earth の"定着"、Water の"流動"、Air の"離散"に続き、Fire は文字通り **感情の激しさ** を軸に据えると予想されます。
 
@@ -37,7 +37,8 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 ## 2. Under Her Rules ── MGI Beyond の新機軸、"クラブ×富豪"の GL
 
-**制作：MGI Beyond（@mgibeyond）／状態：Workshop 段階／放送日未定**
+**制作：MGI Beyond（@mgibeyond）／状態：Workshop 段階**
+
 
 まだ制作序盤（2026 年 7 月 2 日 Workshop D1 開始）というフェーズながら、**Official Pilot ビジュアルが「2M Congratulations」記念投稿**を出すほどの反響を集めている注目作です。
 
@@ -49,7 +50,6 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 **注目ポイント**：MGI Beyond は GL カテゴリでは比較的新興の制作会社。予告のトーンは **上品なミステリアス系ロマンス**（ハイエンドクラブと富裕層社交界を舞台にした構図）で、Meena・Aoom の落ち着いた大人の存在感が印象的です。
 
-具体的な放送日・エピソード数はまだ未発表ですが、workshop 開始からアナウンスまでのペースを考えると、**2026 年内〜2027 年 Q1** ラインが現実的なところです。
 
 ---
 
@@ -67,7 +67,7 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 **注目ポイント**：予告のロゴビジュアル（"LOVE Above the Clouds" の英字＋タイ語タイトル）と Official Pilot 映像から、**ロマンスと駆け引きが同居する大人向けのトーン**が読み取れます。ベテラン女優 Ploy Chermarn Boonyasak が共演に名を連ねていることも、作品の質感への期待を高めています。
 
-放送日・話数・配信先はまだ公式未発表。ハッシュタグは #LoveAboveTheClouds #cuuthailand #Thisa #AnnaSuea #ThisaAnna。
+ハッシュタグは #LoveAboveTheClouds #cuuthailand #Thisa #AnnaSuea #ThisaAnna。
 
 ---
 
@@ -83,7 +83,7 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 **注目ポイント**：タイトル「รักครั้งไหนก็ใช่เธอ（どんな恋のかたちでも、君だった）」から読み取れるとおり、**"second chance／気付き"型のロマンス**が期待されます。DMD の **The Rise Continues** ラインナップとして発表された作品で、ClaudinePraew というペアがメイン主演で共に立つのは初めてになります。
 
-放送日・話数・配信先はまだ公式未発表。ClaudinePraew はメイン主演としてはこれが初共演のペアで、今後の露出増加が予想されます。
+ClaudinePraew はメイン主演としてはこれが初共演のペアで、今後の露出増加が予想されます。
 
 ---
 
@@ -102,7 +102,6 @@ cover_image: "/images/dramas/the-fire.jpg"
 
 **注目ポイント**：タイ GL でゴルフを主軸に据えた作品は珍しく、**スポーツを媒介にした関係性の変化**という構造がどう機能するか要注目です。メイン＋サブの 2 ペア構成という座組も、群像劇として厚みが期待できます。
 
-具体的な放送日・エピソード数・配信先は公式未発表。
 
 ---
 
@@ -120,12 +119,12 @@ cover_image: "/images/dramas/the-fire.jpg"
 | 作品 | 放送 | 状態 |
 |---|---|---|
 | **The Fire** | 2026-07-11 | 今週土曜スタート |
-| Under Her Rules | 未発表 | Workshop 段階 |
-| Love Above The Clouds | 未発表 | Official Pilot 公開済み |
+| Under Her Rules | — | Workshop 段階 |
+| Love Above The Clouds | — | Official Pilot 公開済み |
 | Did You Know | 2026 年予定 | ティーザー公開済み |
 | Fairway of Love | 2026 年予定 | ティーザー公開済み |
 
-まず **The Fire** を今週末きっちり押さえて、あとは "予告解禁順" にウォッチリストに入れておくのがおすすめです。各作品の続報は、[公開予定ドラマ一覧](/dramas/upcoming) から随時追いかけられます。
+まず **The Fire** を今週末きっちり押さえて、あとは "予告解禁順" にウォッチリストに入れておくのがおすすめです。
 
 なお、今回のまとめから外した **[PLS Love](/blog/pls-love-preview)**（LenaMiu 再結成）と **[Always Remember](/blog/always-remember-preview)**（Grace Budsarin 復帰作）は、それぞれ**単体で掘り下げた特集記事**があるので、そちらも合わせてどうぞ。
 

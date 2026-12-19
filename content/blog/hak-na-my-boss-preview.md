@@ -34,7 +34,7 @@ S Class Entertainment が**同社初の GL シリーズ**として打ち出す *
 | **役柄** | Diana = **Chama**（女社長）／ Yoshi = **Nilmookda**（新入社員） |
 | **サブ** | Patcha Patchaploy Rueandaluang |
 | **ジャンル** | オフィス・職場ロマンス × コメディ |
-| **公開時期** | **2026 年内予定**（具体的な放送日・配信先・話数は未発表） |
+| **公開時期** | **2026 年内予定** |
 | **ハッシュタグ** | #HakNaMyBoss #ฮักนะMyBoss |
 
 [Hak Na My Boss 作品詳細 →](/dramas/hak-na-my-boss)
@@ -148,16 +148,8 @@ Tanwarin 監督の作家性を体感したい方は、**The Eclipse**（2022）�
 
 ---
 
-## 公開待ちのポイント
+## 最新情報の追い方
 
-公式から発表されていない要素：
-
-- ❓ 放送開始日（"2026 年内予定" のみ）
-- ❓ 全話数
-- ❓ 配信プラットフォーム（S Class の YouTube + iQIYI / Netflix 系？）
-- ❓ メインティーザー（写真ビジュアルのみ解禁、動画予告は未公開）
-
-これらが解禁されたら追記更新します。
 公式 Instagram **[@sclass.entertainment](https://www.instagram.com/sclass.entertainment/)** をフォローして第一報を待つのが最速です。
 
 ---

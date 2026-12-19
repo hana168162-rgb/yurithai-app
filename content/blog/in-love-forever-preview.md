@@ -11,7 +11,6 @@ cover_image: "/images/dramas/in-love-forever.jpg"
 **Channel 3 名義としては LingOrm 第3作**、放送開始は **2026年6月19日（金）20:30 タイ時間**。
 
 本記事では、現時点で公式・MyDramaList・TMDB に掲載されている**確実な情報のみ**を整理します。
-未確定の項目は「未確認」として明記しています。
 
 > **タグライン**: "The real challenge begins after 'I do.'"
 > （「I do」のあとが、本当の試練）
@@ -30,8 +29,8 @@ cover_image: "/images/dramas/in-love-forever.jpg"
 | **主演** | [LingLing Kwong](/cast/ling) × [Orm Kornnaphat](/cast/orm)（[LingOrm](/blog/lingorm-history)）|
 | **位置づけ** | LingOrm × Channel 3 タッグの第3作 |
 | **配信** | Channel 3 HD（33ch）放送 + 3Plus 同時配信 / 3Plus Premium・Netflix で見逃し |
-| **話数** | 未発表 |
-| **監督・脚本** | 公式から個別アナウンス未確認 |
+| **話数** | — |
+| **監督・脚本** | — |
 
 [作品ページ →](/dramas/in-love-forever)
 
@@ -121,16 +120,6 @@ In Love Forever に含まれる、公式情報から確認できる定番要素:
 
 ---
 
-## 続報があれば追記します
-
-ティーザー段階ですので、以下の項目は判明次第アップデートします:
-
-- 全話数
-- 監督・脚本の正式発表
-- サブキャスト
-- 日本配信の確定情報
-- OST 情報
-- ファンミーティング・PR スケジュール
 
 ---
 

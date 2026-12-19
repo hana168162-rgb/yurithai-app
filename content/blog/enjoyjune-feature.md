@@ -236,7 +236,6 @@ Denied Love Special Endless で、「**結婚後の関係性まで描ける**」
 
 ## 今後の展望
 
-2026年6月時点で、Denied Love Special Endless 以降の新作主演はまだ**公式未発表**です。
 ただし、
 
 - **WeTV との関係が複数作続いている**（本編 + Special）

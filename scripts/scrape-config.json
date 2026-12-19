@@ -162,6 +162,7 @@
     "cross_check_required": true,
     "publish_without_official_source": false,
     "credit_format": "情報元: @{official_username}",
-    "no_fan_account_credits_in_public": true
+    "no_fan_account_credits_in_public": true,
+    "no_uncertain_phrases": "未発表・未確認・未定・続報待ち・TBA 等の表現は書かない。確認できていない項目は null または省略する"
   }
 }

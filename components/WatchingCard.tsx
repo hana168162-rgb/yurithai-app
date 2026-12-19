@@ -60,9 +60,9 @@ export function WatchingCard({
             {drama.title_th}
           </p>
         )}
-        {!hideProduction && (
+        {!hideProduction && drama.production && (
           <p className="text-[13px] md:text-xs text-yuri-muted mb-1">
-            {drama.production ?? "制作元未確認"}
+            {drama.production}
           </p>
         )}
         {cardCastLabel(drama) && (

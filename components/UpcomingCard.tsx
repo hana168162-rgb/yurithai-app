@@ -5,6 +5,7 @@ import Image from "next/image";
 import type { UpcomingDrama } from "@/lib/types";
 import { gradientForSlug } from "@/lib/style";
 import { cardCastLabel } from "@/lib/pair-name";
+import { knownOrNull } from "@/lib/certainty";
 
 export function UpcomingCard({
   drama,
@@ -36,7 +37,7 @@ export function UpcomingCard({
             aria-hidden
           />
         )}
-        {drama.announced_for && (
+        {knownOrNull(drama.announced_for) && (
           <div
             className="absolute bottom-2 left-2 z-10 text-xs font-medium px-2 py-0.5 rounded text-yuri-cream"
             style={{ background: "rgba(165,197,212,0.92)" }}
@@ -55,9 +56,9 @@ export function UpcomingCard({
             {drama.title_th}
           </p>
         )}
-        {!hideProduction && (
+        {!hideProduction && drama.production && (
           <p className="text-[13px] md:text-xs text-yuri-muted mb-1">
-            {drama.production ?? "制作元未確認"}
+            {drama.production}
           </p>
         )}
         {cardCastLabel(drama) && (

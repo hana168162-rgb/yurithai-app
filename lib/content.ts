@@ -135,7 +135,7 @@ export function getUpcomingSortedByDate(): UpcomingDrama[] {
     }
     // filming フラグ: 日付は未確定だが撮影中で確度が高い作品
     if (d.filming) return [1, 0, a];
-    if (d.pending || a === "未発表" || a === "未定") return [3, 0, a];
+    if (d.pending || !a || a === "未発表" || a === "未定") return [3, 0, a];
     return [2, 0, a];
   };
   return [...upcoming].sort((a, b) => {

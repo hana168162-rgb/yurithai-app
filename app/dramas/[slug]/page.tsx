@@ -35,6 +35,7 @@ import type {
   UpcomingDrama,
   AnyDrama,
 } from "@/lib/types";
+import { cleanNote, cleanSentences, isUncertain, knownOrNull } from "@/lib/certainty";
 
 const SITE_URL = "https://yurithai.jp";
 
@@ -77,8 +78,9 @@ export function generateMetadata({
   // synopsis があればそれを後置し、最後にメタ情報（主演ペア）を必ず添える。
   const rawSynopsis =
     full?.synopsis ?? ("synopsis" in drama ? (drama.synopsis as string | undefined) : undefined);
-  const synopsisSnippet = rawSynopsis ? rawSynopsis.replace(/\s+/g, " ").slice(0, 110) : "";
-  const castSuffix = drama.cast_pair ? `主演: ${drama.cast_pair}。` : "";
+  const cleanSyn = cleanSentences(rawSynopsis);
+  const synopsisSnippet = cleanSyn ? cleanSyn.replace(/\s+/g, " ").slice(0, 110) : "";
+  const castSuffix = drama.cast_pair && !isUncertain(drama.cast_pair) ? `主演: ${drama.cast_pair}。` : "";
   const description =
     `タイGLドラマ「${drama.title_ja}」${
       drama.title_en && drama.title_en !== drama.title_ja ? `（${drama.title_en}）` : ""
@@ -156,8 +158,12 @@ export default function DramaDetailPage({
   const titleTh = upcoming?.title_th ?? null;
   const youtubeTeaser =
     "youtube_teaser" in drama ? drama.youtube_teaser : null;
-  const note = "note" in drama ? drama.note : "";
-  const synopsis = full?.synopsis ?? "";
+  // 未発表・未確認などの不確定情報は表示しない（lib/certainty.ts）
+  const note = cleanNote("note" in drama ? drama.note : "");
+  const synopsis = cleanSentences(
+    full?.synopsis ?? ("synopsis" in drama ? (drama.synopsis as string | undefined) : "") ?? "",
+  );
+  const knownAnnounced = knownOrNull(upcoming?.announced_for);
 
   const year = full?.year ?? null;
   const episodes = full?.episodes ?? null;
@@ -311,7 +317,7 @@ export default function DramaDetailPage({
                   className="text-[10px] font-medium px-2 py-0.5 rounded text-yuri-cream"
                   style={{ background: "rgba(165,197,212,0.92)" }}
                 >
-                  {upcoming?.announced_for ?? "公開予定"}
+                  {knownAnnounced ?? "公開予定"}
                 </span>
               ) : (
                 <StatusBadge
@@ -343,7 +349,7 @@ export default function DramaDetailPage({
               </p>
             )}
             <p className="text-[14px] md:text-sm text-yuri-ink/70 mb-4 leading-relaxed">
-              {year ?? airingPeriod ?? upcoming?.announced_for ?? "公開時期 未定"}
+              {year ?? airingPeriod ?? knownAnnounced}
               {drama.production && (
                 <>
                   <span className="mx-1">·</span>
@@ -410,21 +416,18 @@ export default function DramaDetailPage({
           )}
         </section>
 
-        {/* 2. Teaser — order-2 (mobile & PC same) */}
-        <section className="order-2 mb-8">
-          <h2 className="text-base font-medium text-yuri-navy mb-3">
-            予告
-          </h2>
-          {getYouTubeId(youtubeTeaser) ? (
+        {/* 2. Teaser — order-2 (mobile & PC same)。予告が無い作品はセクションごと出さない */}
+        {getYouTubeId(youtubeTeaser) && (
+          <section className="order-2 mb-8">
+            <h2 className="text-base font-medium text-yuri-navy mb-3">
+              予告
+            </h2>
             <YouTubeEmbed src={youtubeTeaser} />
-          ) : (
-            <div className="bg-yuri-surface border border-yuri-edge rounded-lg p-4 text-sm text-yuri-muted">
-              予告は準備中です。
-            </div>
-          )}
-        </section>
+          </section>
+        )}
 
-        {/* 3. Where-to-watch — mobile: order-3 / PC: order-6 */}
+        {/* 3. Where-to-watch — mobile: order-3 / PC: order-6。配信先が無い作品はセクションごと出さない */}
+        {streamingLinks.length > 0 && (
         <section className="order-3 md:order-6 mb-8">
           <h2 className="text-base font-medium text-yuri-navy mb-3">
             どこで見れる？
@@ -450,6 +453,7 @@ export default function DramaDetailPage({
             />
           )}
         </section>
+        )}
 
         {/* 制作・放送情報 — mobile: order-7 / PC: order-7 (一番下) */}
         {note && (
@@ -546,11 +550,7 @@ export default function DramaDetailPage({
                         </p>
                       ))}
                   </div>
-                ) : (
-                  <p className="text-xs text-yuri-muted italic mb-4">
-                    レビュー本文は準備中
-                  </p>
-                )}
+                ) : null}
 
                 {full.review.highlights.length > 0 && (
                   <div className="mb-2">

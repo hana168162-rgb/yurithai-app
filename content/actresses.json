@@ -345,13 +345,15 @@
     "nationality": "Thai",
     "height_cm": 169,
     "filmography": [
-      "Mate"
+      "Mate",
+      "Always Remember"
     ],
     "agency": "フリー",
     "instagram": "gracebudsarin",
     "name_en": "Grace",
     "pair_names": [
-      "GraceOaey"
+      "GraceOaey",
+      "GraceWhan"
     ]
   },
   {
@@ -3159,6 +3161,25 @@
     "notes": "iQIYI Thailand 自社 GL アーティストとして公式紹介。Villain Star で Keow 役（ベテランヴィラニス女優）として主演予定。",
     "pair_names": [
       "TitaKarn"
+    ]
+  },
+  {
+    "id": "whan",
+    "name_ja": "ワーン",
+    "real_name": "Chananan \"Whan\" Lertpanyapornchai",
+    "birth_date": null,
+    "age": null,
+    "nationality": "Thai",
+    "height_cm": null,
+    "filmography": [
+      "Always Remember"
+    ],
+    "agency": "ZENSE MORE",
+    "instagram": "whan_chananan",
+    "name_en": "Whan",
+    "notes": "タイ語名: หวาน ชนนันท์ เลิศปัญญาพรชัย。2026年6月に ZENSE MORE への加入が公式発表され、Grace Budsarin との GraceWhan として Always Remember で主演。情報元: @zense_series",
+    "pair_names": [
+      "GraceWhan"
     ]
   }
 ]

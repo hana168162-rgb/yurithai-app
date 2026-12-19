@@ -163,6 +163,7 @@
     "publish_without_official_source": false,
     "credit_format": "情報元: @{official_username}",
     "no_fan_account_credits_in_public": true,
-    "no_uncertain_phrases": "未発表・未確認・未定・続報待ち・TBA 等の表現は書かない。確認できていない項目は null または省略する"
+    "no_uncertain_phrases": "未発表・未確認・未定・続報待ち・TBA 等の表現は書かない。確認できていない項目は null または省略する",
+    "changes_need_official": "中止・降板・ペア解消などの変更も、公式発表が確認できるまでサイトには反映しない（ファン情報だけなら現状維持）"
   }
 }

@@ -93,3 +93,39 @@ export function getRelatedBlogPosts(slug: string, limit = 4): BlogPostMeta[] {
     .slice(0, limit)
     .map((s) => s.p);
 }
+
+/** 全記事（本文込み）。ビルド・再生成ごとに1回だけ読む */
+let _allFull: BlogPost[] | null = null;
+function allFullPosts(): BlogPost[] {
+  if (_allFull) return _allFull;
+  const posts: BlogPost[] = fs.existsSync(BLOG_DIR)
+    ? fs
+        .readdirSync(BLOG_DIR)
+        .filter((f) => f.endsWith(".md"))
+        .map((f) => readPostFile(f))
+        .filter((p): p is BlogPost => p !== null)
+    : [];
+  _allFull = posts;
+  return posts;
+}
+
+/**
+ * 指定ページ（例: "/dramas/pluto", "/cast/freen"）へリンクしている記事を新しい順に返す。
+ * 作品・女優ページの「関連記事」用（内部リンクを双方向にして回遊とSEOを強化）。
+ */
+export function getBlogPostsLinkingTo(path: string, limit = 6): BlogPostMeta[] {
+  return allFullPosts()
+    .filter((p) => p.body_md.includes(`](${path})`) || p.body_md.includes(`](${path}#`))
+    .sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date))
+    .slice(0, limit)
+    .map((p) => ({
+      slug: p.slug,
+      title: p.title,
+      description: p.description,
+      date: p.date,
+      updated: p.updated,
+      category: p.category,
+      tags: p.tags,
+      cover_image: p.cover_image,
+    }));
+}

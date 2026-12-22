@@ -9,6 +9,7 @@ import {
 import { JsonLd, buildPersonJsonLd, buildBreadcrumbJsonLd } from "@/components/JsonLd";
 import oshithaiLinks from "@/content/oshithai-links.json";
 import { gradientForSlug, nationalityFlags, agencyBadgeStyle } from "@/lib/style";
+import { getBlogPostsLinkingTo } from "@/lib/blog";
 
 // 出演作品のステータスを最新化するため、1時間ごとに再生成
 export const revalidate = 3600;
@@ -33,16 +34,20 @@ export function generateMetadata({
   // SEO: タイトル先頭に「タイGL女優」を付けて、ジャンル + 個人名の組み合わせで
   // 「タイGL 女優 ◯◯」「タイGL ペア ◯◯」などの検索にヒットしやすくする。
   // layout.tsx の template が "%s ｜ YuriThai（ユリタイ）" を付ける。
-  const title = `${displayName} ${actress.real_name}｜タイGL女優プロフィール・出演作品`;
+  // 本名が未登録の女優もいるため、無い場合はタイトル・説明文に出さない（"null" と表示しない）
+  const realName = actress.real_name || "";
+  const title = `${displayName}${realName ? ` ${realName}` : ""}｜タイGL女優プロフィール・出演作品`;
 
-  const desc_parts = [
-    `タイGL女優 ${displayName}（${actress.real_name}）`,
-    actress.agency ? `所属: ${actress.agency}` : "",
-    actress.nationality ? `国籍: ${actress.nationality}` : "",
-    actress.birth_date ? `生年月日: ${actress.birth_date}` : "",
-    "の詳細プロフィール・出演タイGLドラマ一覧を日本語で。",
-  ].filter(Boolean);
-  const description = desc_parts.join(" / ");
+  const pairs = actress.pair_names ?? [];
+  const films = actress.filmography ?? [];
+  const description = [
+    `タイGL女優 ${displayName}${realName ? `（${realName}）` : ""}のプロフィールと出演作品を日本語で。`,
+    pairs.length > 0 ? `${pairs.join("・")}として活動。` : "",
+    films.length > 0 ? `出演作: ${films.slice(0, 4).join("、")}。` : "",
+    actress.agency ? `所属: ${actress.agency}。` : "",
+  ]
+    .filter(Boolean)
+    .join("");
 
   return {
     title,
@@ -56,7 +61,8 @@ export function generateMetadata({
       "タイ百合",
       actress.name_en,
       actress.name_ja,
-      actress.real_name,
+      ...(realName ? [realName] : []),
+      ...pairs,
       ...(actress.agency ? [actress.agency] : []),
       "YuriThai",
       "ユリタイ",
@@ -73,7 +79,7 @@ export function generateMetadata({
           url: `${SITE_URL}/api/og/actress/${actress.id}`,
           width: 1200,
           height: 630,
-          alt: `タイGL女優 ${displayName}（${actress.real_name}）`,
+          alt: `タイGL女優 ${displayName}${realName ? `（${realName}）` : ""}`,
         },
       ],
     },
@@ -95,6 +101,7 @@ export default function ActressDetailPage({
   if (!actress) notFound();
 
   const dramaList = getDramasForActress(actress.id);
+  const relatedPosts = getBlogPostsLinkingTo(`/cast/${actress.id}`);
   const dramaTitles = dramaList.map((d) => d.title_ja);
 
   const personJsonLd = buildPersonJsonLd(actress, dramaTitles);
@@ -308,6 +315,30 @@ export default function ActressDetailPage({
           </div>
         )}
       </section>
+
+      {/* 関連記事（この女優ページにリンクしているブログ記事） */}
+      {relatedPosts.length > 0 && (
+        <section className="mt-8">
+          <h2 className="text-lg font-medium text-yuri-navy mb-3">関連記事</h2>
+          <ul className="space-y-2">
+            {relatedPosts.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/blog/${p.slug}`}
+                  className="block bg-yuri-surface border border-yuri-edge rounded-lg px-4 py-3 hover:border-yuri-rose/40 transition-colors"
+                >
+                  <span className="block text-sm font-medium text-yuri-ink leading-snug">
+                    {p.title}
+                  </span>
+                  <span className="block text-[11px] text-yuri-muted mt-0.5">
+                    {(p.updated || p.date).replace(/-/g, ".")}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* 補足 */}
       <p className="mt-8 text-[11px] text-yuri-muted">

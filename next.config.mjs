@@ -32,6 +32,12 @@ const nextConfig = {
       // ---- 旧URL → 新URL の 301 リダイレクト ----
       // slug変更で生じた404（Search Console）の解消用。
       // 新たなリネームが出たら、ここに { source, destination, permanent:true } を追記する。
+      // 自動生成のテスト記事（内容が薄く、推測を含むため削除）
+      {
+        source: "/blog/2026-06-18-test-update",
+        destination: "/blog",
+        permanent: true,
+      },
       {
         source: "/dramas/rental-love",
         destination: "/dramas/rental-love-lab",

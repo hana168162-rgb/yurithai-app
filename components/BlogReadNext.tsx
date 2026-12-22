@@ -15,7 +15,7 @@ export function BlogReadNext({ posts }: { posts: BlogPostMeta[] }) {
         href="/recommend"
         className="block rounded-xl border border-yuri-edge bg-gradient-to-br from-yuri-navy to-yuri-rose text-yuri-cream px-5 py-5 mb-8 hover:opacity-95 transition-opacity"
       >
-        <p className="text-[11px] tracking-wider opacity-90 mb-1">✦ 5問でわかる</p>
+        <p className="text-[11px] tracking-wider opacity-90 mb-1">✦ 7問でわかる</p>
         <p className="text-base font-medium leading-snug mb-1">
           あなたに合うタイGLは？
         </p>

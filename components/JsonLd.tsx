@@ -82,8 +82,8 @@ export function buildPersonJsonLd(actress: Actress, dramaTitles: string[]) {
   const data: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: actress.real_name,
-    alternateName: [actress.name_en, actress.name_ja],
+    name: actress.real_name || actress.name_en,
+    alternateName: [actress.name_en, actress.name_ja].filter(Boolean),
     url: `${SITE_URL}/cast/${actress.id}`,
     jobTitle: "Actress",
   };

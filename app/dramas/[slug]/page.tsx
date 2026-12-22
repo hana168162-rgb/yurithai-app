@@ -36,6 +36,7 @@ import type {
   AnyDrama,
 } from "@/lib/types";
 import { cleanNote, cleanSentences, isUncertain, knownOrNull } from "@/lib/certainty";
+import { getBlogPostsLinkingTo } from "@/lib/blog";
 
 const SITE_URL = "https://yurithai.jp";
 
@@ -199,6 +200,7 @@ export default function DramaDetailPage({
       ].filter((s) => s.tags && s.tags.length > 0)
     : [];
 
+  const relatedPosts = getBlogPostsLinkingTo(`/dramas/${drama.slug}`);
   const pairName = extractPairName(drama.cast_pair);
   // 複数主演（cast_groups）の場合は全ペア分の女優を集める
   const groupPairs = (drama.cast_groups ?? [])
@@ -613,6 +615,33 @@ export default function DramaDetailPage({
               関連作品
             </h2>
             <RelatedDramas groups={relatedGroups} />
+          </section>
+        )}
+
+
+        {/* 関連記事（このページにリンクしているブログ記事） */}
+        {relatedPosts.length > 0 && (
+          <section className="order-8 md:order-8 mb-8">
+            <h2 className="text-base font-medium text-yuri-navy mb-3">
+              この作品の関連記事
+            </h2>
+            <ul className="space-y-2">
+              {relatedPosts.map((p) => (
+                <li key={p.slug}>
+                  <Link
+                    href={`/blog/${p.slug}`}
+                    className="block bg-yuri-surface border border-yuri-edge rounded-lg px-4 py-3 hover:border-yuri-rose/40 transition-colors"
+                  >
+                    <span className="block text-sm font-medium text-yuri-ink leading-snug">
+                      {p.title}
+                    </span>
+                    <span className="block text-[11px] text-yuri-muted mt-0.5">
+                      {(p.updated || p.date).replace(/-/g, ".")}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

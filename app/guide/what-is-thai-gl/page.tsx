@@ -401,7 +401,7 @@ export default function WhatIsThaiGlPage() {
           自分に合うタイGLが分からない？
         </p>
         <p className="text-sm text-yuri-muted mb-4">
-          5問の診断で、あなたに合った1作をご提案します。
+          7問の診断で、あなたに合った1作をご提案します。
         </p>
         <Link
           href="/recommend"

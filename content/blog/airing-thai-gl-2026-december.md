@@ -17,14 +17,14 @@ cover_image: "/images/dramas/oxytoxin.jpg"
 
 | 曜日 | 時間（日本） | 作品 | 主な配信先 |
 |---|---|---|---|
+| 水 | 21:00〜 | [Buy My Boss](/dramas/buy-my-boss) | iQIYI（UNCUT独占） |
 | 水 | 22:30〜 | [Built in Love](/dramas/built-in-love) | GMM25 / WeTV（UNCUT版は23:30〜） |
 | 金 | ― | [Love Me to Hurt Me](/dramas/love-me-to-hurt-me) | Ch3 / 3Plus |
 | 土 | 22:00〜 | [Under Her Rules](/dramas/under-her-rules) | iQIYI（UNCUT独占） |
 | 土 | 23:30〜 | [Oxytoxin](/dramas/oxytoxin) | GMM25 / Netflix 同時配信 |
 | 土 | 24:30〜 | [Hak Na My Boss](/dramas/hak-na-my-boss) | 3Plus |
-| 日 | 24:30〜 | [Love Bound](/dramas/love-bound) | Channel 9 / YouTube |
+| 日 | 24:30〜 | [Love Bound](/dramas/love-bound) | Channel 9 / YouTube / iQIYI（UNCUT独占） |
 | ― | ― | [DEBUT My Beat](/dramas/debut-my-beat) | iQIYI |
-| ― | ― | [Buy My Boss](/dramas/buy-my-boss) | YouTube（FRT Entertainment） |
 
 「―」は公式から時間の案内がまだ出ていないものです。
 
@@ -46,17 +46,17 @@ Meena Rina と Aoom Thaweeporn の MeenBabe 主演。公式のキャッチコピ
 
 ## 3. Love Bound（รักนี้ตีตรา）
 
-**制作：Kongthup's Production ／ 毎週日曜 24:30〜（Channel 9）／ 全8話・12月27日最終回**
+**制作：Kongthup's Production ／ 毎週日曜 24:30〜（Channel 9）／ iQIYI で UNCUT 独占配信 ／ 全8話・12月27日最終回**
 
 OrmFolk をメインに、NamwaRada、ZenPat の**3ペア6人**が主演。タイトルは「この愛は烙印」という意味で、「烙印を押された愛は、永遠に心を結ぶ絆になるのか、それとも誰も逃れられない罠なのか」という問いかけが作品のテーマです。
 
-テレビ放送の翌週から Kongthup's の YouTube チャンネルで配信されるので、日本からも追いかけやすい作品です。**12月27日に最終回**を迎えるので、今から一気見するのにちょうどいいタイミングです。
+テレビ放送の翌週から Kongthup's の YouTube チャンネルで配信されるので、日本からも追いかけやすい作品です。UNCUT 版は iQIYI のアプリと IQ.com の独占配信です。**12月27日に最終回**を迎えるので、今から一気見するのにちょうどいいタイミングです。
 
 ## 4. Buy My Boss
 
-**制作：FRT Entertainment ／ 2026年12月2日スタート ／ FRT Entertainment の YouTube で配信**
+**制作：FRT Entertainment ／ 2026年12月2日スタート・毎週水曜 21:00〜 ／ iQIYI で UNCUT 独占配信**
 
-Ying Anada と Aom Punyawee の YingAom 主演。キャッチコピーは「職場ではあなたがボス、でもベッドではそうじゃない」。職場の力関係と、プライベートな関係の逆転を描きます。『SHADES』と同じ FRT Entertainment の作品で、YouTube で観られます。
+Ying Anada と Aom Punyawee の YingAom 主演。キャッチコピーは「職場ではあなたがボス、でもベッドではそうじゃない」。職場の力関係と、プライベートな関係の逆転を描きます。『SHADES』と同じ FRT Entertainment の作品です。UNCUT 版は iQIYI のアプリまたは IQ.com で観られます。第1話は On Air Cut 版が FRT Entertainment の YouTube でも配信されています。
 
 ## 5. Built in Love（ก่อร่างสร้างเลิฟ）
 

@@ -94,6 +94,12 @@
       ],
       "Amarin TV": [
         "https://www.instagram.com/amarintvhd/"
+      ],
+      "K11D House": [
+        "https://www.instagram.com/k11d_house/"
+      ],
+      "Tricreation": [
+        "https://www.instagram.com/tricreationth/"
       ]
     },
     "individual_agencies": {
@@ -129,8 +135,10 @@
         "title": "SomoPingping 新作GL（タイトル未発表 / K11D House）",
         "detected_date": "2026-11-23",
         "detected_via": "workshop start reported by sawadeegl (2026-11-19)",
-        "check_accounts": [],
-        "_note": "K11D House の公式アカウント未検証（@k11d_house は要実在確認）。確認後 check_accounts に追加",
+        "check_accounts": [
+          "https://www.instagram.com/k11d_house/"
+        ],
+        "_note": "K11D House 公式 @k11d_house を2026-12-23に確認・登録済み（プロフィールの YouTube @K11D_House と一致）",
         "signals": [
           "K11D",
           "Somo",

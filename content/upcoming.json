@@ -699,5 +699,71 @@
         ]
       }
     ]
+  },
+  {
+    "id": 264,
+    "slug": "shades-special-episode",
+    "title_ja": "SHADES Special Episode",
+    "title_en": "SHADES Special Episode",
+    "title_th": null,
+    "production": "FRT Entertainment",
+    "cast_pair": null,
+    "status": "upcoming",
+    "announced_for": "2027年1月16日",
+    "synopsis": "SHADES のキャラクターたちの物語と関係の続きを描き、新学期（SHADES II）へとつなぐ特別編。",
+    "note": "FRT Entertainment 制作 / 公開日: 2027-01-16 / SHADES（全6話）と続編 SHADES II をつなぐ特別編 / 台本読みの公式動画に Niky、Opal × Mint、Puyfai × Ploy が登場 / ハッシュタグ #ShadesGL / 情報元: @shadesofficial.frt @frt.entertainment",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null,
+    "series": "shades"
+  },
+  {
+    "id": 265,
+    "slug": "shades-2",
+    "title_ja": "SHADES II",
+    "title_en": "SHADES II",
+    "title_th": null,
+    "production": "FRT Entertainment",
+    "cast_pair": null,
+    "status": "upcoming",
+    "announced_for": "2027年予定",
+    "synopsis": "SHADES の続編。新学期を舞台に、新たな物語と秘密が描かれる。",
+    "note": "FRT Entertainment 制作 / SHADES の続編 / 2027年公開 / オーディション番組「The Next Shades by L'CLINIC」の優勝者が出演 / ハッシュタグ #ShadesGL #SHADESSS2 / 情報元: @shadesofficial.frt @frt.entertainment",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null,
+    "series": "shades"
+  },
+  {
+    "id": 266,
+    "slug": "tied-souls",
+    "title_ja": "Tied Souls",
+    "title_en": "Tied Souls",
+    "title_th": "ผูกขวัญ",
+    "production": "K11D House",
+    "cast_pair": "Somo Chompoonut × Pingping Panissara（SomoPingping）",
+    "status": "upcoming",
+    "announced_for": null,
+    "synopsis": "偶然から始まったように見える二人の縁には、思いもよらない理由があるのかもしれない ── ロマンスとミステリーを織り交ぜた GL シリーズ。",
+    "note": "K11D House 制作 / 主演: Somo Chompoonut（@somo_chompoonut）× Pingping Panissara（@pingvibesss_） / ジャンル: ロマンス・ミステリー / パイロット映像: 2027年1月公開 / ハッシュタグ #ผูกขวัญ #TiedSoulsSeries / 情報元: @k11d_house",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null
+  },
+  {
+    "id": 267,
+    "slug": "i-grant-my-wish",
+    "title_ja": "I Grant My Wish",
+    "title_en": "I Grant My Wish",
+    "title_th": "วันที่ฉันขอสามีจากเจ้าแม่",
+    "production": "Tri Creation",
+    "cast_pair": "Friend Dina × NineNine（FriendNineNine）",
+    "status": "upcoming",
+    "announced_for": "2027年予定",
+    "synopsis": "Tri Creation の 2027 年ラインナップ作品。FriendNineNine 主演。",
+    "note": "Tri Creation 制作（TRI CREATION 2027 LINE UP） / 主演: Friend Dina（@friend_dina）× NineNine（@nnineenninee）= FriendNineNine / ハッシュタグ #วันที่ฉันขอสามีจากเจ้าแม่ #IGrantMyWish #FriendNineNine / 情報元: @tricreationth",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null
   }
 ]

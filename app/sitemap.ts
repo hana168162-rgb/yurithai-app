@@ -4,7 +4,7 @@ import {
   watching,
   upcoming,
   actresses,
-  allTagSlugs,
+  indexableTagSlugs,
 } from "@/lib/content";
 import { allBlogSlugs, getAllBlogPosts } from "@/lib/blog";
 
@@ -145,7 +145,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // タグ個別ページ
-  const tagPages: MetadataRoute.Sitemap = allTagSlugs().map((slug) => ({
+  const tagPages: MetadataRoute.Sitemap = indexableTagSlugs().map((slug) => ({
     url: `${SITE_URL}/tags/${slug}`,
     changeFrequency: "monthly" as const,
     priority: 0.6,

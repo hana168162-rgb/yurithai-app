@@ -7,6 +7,7 @@ import {
   getDramasByTag,
   getCategoryForTag,
   TAG_CATEGORY_LABELS,
+  TAG_INDEX_MIN_DRAMAS,
 } from "@/lib/content";
 import { DramaCard } from "@/components/DramaCard";
 import {
@@ -40,6 +41,7 @@ export function generateMetadata({
     // layout.tsx の template が ｜ YuriThai を付ける
     return {
       title: `「${tag}」のタイGLドラマ`,
+      robots: { index: false, follow: true },
     };
   }
 
@@ -62,6 +64,10 @@ export function generateMetadata({
   return {
     title,
     description,
+    // 作品数が少ないタグは「薄いページ」になるため検索結果には載せない（リンクはたどらせる）
+    ...(dramas.length < TAG_INDEX_MIN_DRAMAS
+      ? { robots: { index: false, follow: true } }
+      : {}),
     keywords: [
       "タイGL",
       "タイGLドラマ",

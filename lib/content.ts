@@ -1159,6 +1159,20 @@ export function allTagSlugs(): string[] {
 }
 
 /**
+ * 検索エンジンに載せるタグページの最低作品数。
+ * これ未満のタグページは作品ページとほぼ同じ内容の「薄いページ」になるため、
+ * noindex にしてサイトマップからも外す（ページ自体はサイト内回遊用に残す）。
+ */
+export const TAG_INDEX_MIN_DRAMAS = 3;
+
+/** サイトマップに載せるタグ（作品数が TAG_INDEX_MIN_DRAMAS 以上） */
+export function indexableTagSlugs(): string[] {
+  return allTagSlugs().filter(
+    (slug) => getDramasByTag(slugToTag(slug)).length >= TAG_INDEX_MIN_DRAMAS,
+  );
+}
+
+/**
  * 作品ごとの聖地巡礼ブログ記事スラッグ。
  * 作品詳細ページからこのマップを参照し、該当記事がなければ一般ガイドへフォールバック。
  */

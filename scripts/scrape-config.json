@@ -100,6 +100,9 @@
       ],
       "Tricreation": [
         "https://www.instagram.com/tricreationth/"
+      ],
+      "S.NUR Entertainment": [
+        "https://www.instagram.com/s.nurentertainment/"
       ]
     },
     "individual_agencies": {
@@ -129,37 +132,6 @@
           "series",
           "FreenBecky",
           "romantic comedy"
-        ]
-      },
-      {
-        "title": "SomoPingping 新作GL（タイトル未発表 / K11D House）",
-        "detected_date": "2026-11-23",
-        "detected_via": "workshop start reported by sawadeegl (2026-11-19)",
-        "check_accounts": [
-          "https://www.instagram.com/k11d_house/"
-        ],
-        "_note": "K11D House 公式 @k11d_house を2026-12-23に確認・登録済み（プロフィールの YouTube @K11D_House と一致）",
-        "signals": [
-          "K11D",
-          "Somo",
-          "Pingping",
-          "workshop",
-          "GL",
-          "ซีรีส์"
-        ]
-      },
-      {
-        "title": "Arhoung × Zara 新作GL（WeTV Always More 2027 で発表見込み）",
-        "detected_date": "2026-11-23",
-        "detected_via": "Arhoung live, reported by sawadeegl (2026-11-21)",
-        "check_accounts": [],
-        "_note": "制作会社不明。2026-11-26 WeTV Always More 2027 の公式発表後に確認",
-        "signals": [
-          "Arhoung",
-          "Zara",
-          "WeTV",
-          "Always More",
-          "2027"
         ]
       }
     ]

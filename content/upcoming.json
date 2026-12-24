@@ -293,7 +293,7 @@
     "announced_for": null,
     "pending": true,
     "synopsis": "MGI Beyond の新 GL シリーズ第 1 弾。オーディションで新ペア主演 4 名を選出予定 ── 4 名のうち 2 名がこの『ถอนของ』の主演を務める。",
-    "note": "MGI Beyond 制作 / GL シリーズ 2 本立て企画の第 1 弾 / 2026 年 9 月時点で **オーディション開催中**（応募者から 4 名を選出、2 名ずつが 2 シリーズの主演に） / 情報源: MGI Beyond 公式（@mgibeyond）+ Miss Grand Thailand（@missgrandthailand）2026-09 IG 投稿 / ハッシュタグ #ถอนของ #MGIBeyond",
+    "note": "MGI Beyond 制作 / GL シリーズ 2 本立て企画の第 1 弾 / 主演オーディション「MGI Beyond The Audition 2027」開催中、応募締切 2027-01-05（応募者から 4 名を選出、2 名ずつが 2 シリーズの主演に） / 情報源: MGI Beyond 公式（@mgibeyond）+ Miss Grand Thailand（@missgrandthailand）2026-09 IG 投稿 / ハッシュタグ #ถอนของ #MGIBeyond",
     "cover_image": null,
     "cover_credit": null,
     "youtube_teaser": null
@@ -310,7 +310,7 @@
     "announced_for": null,
     "pending": true,
     "synopsis": "MGI Beyond の新 GL シリーズ第 2 弾。オーディションで選出される 4 名のうち残る 2 名がこの『ดวงใจสมิง』の主演を務める。",
-    "note": "MGI Beyond 制作 / GL シリーズ 2 本立て企画の第 2 弾 / 2026 年 9 月時点で **オーディション開催中**（応募者から 4 名を選出、2 名ずつが 2 シリーズの主演に） / 情報源: MGI Beyond 公式（@mgibeyond）+ Miss Grand Thailand（@missgrandthailand）2026-09 IG 投稿 / ハッシュタグ #ดวงใจสมิง #MGIBeyond",
+    "note": "MGI Beyond 制作 / GL シリーズ 2 本立て企画の第 2 弾 / 主演オーディション「MGI Beyond The Audition 2027」開催中、応募締切 2027-01-05（応募者から 4 名を選出、2 名ずつが 2 シリーズの主演に） / 情報源: MGI Beyond 公式（@mgibeyond）+ Miss Grand Thailand（@missgrandthailand）2026-09 IG 投稿 / ハッシュタグ #ดวงใจสมิง #MGIBeyond",
     "cover_image": null,
     "cover_credit": null,
     "youtube_teaser": null
@@ -765,5 +765,32 @@
     "cover_image": "https://sls8b7fsktv56vzr.public.blob.vercel-storage.com/dramas/i-grant-my-wish.jpg",
     "cover_credit": "Tri Creation Official Poster (Instagram @tricreationth, 2026-09-11)",
     "youtube_teaser": null
+  },
+  {
+    "id": 269,
+    "slug": "lucky-one",
+    "title_ja": "Lucky One",
+    "title_en": "Lucky One: When Heaven Sent You",
+    "title_th": "ที่ฟ้ามาโปรด",
+    "production": "WeTV Original × COPY A BANGKOK",
+    "cast_pair": "Zara Rada × Arhoung Nattawadee Pipobpornchai（ZaHoung）",
+    "status": "upcoming",
+    "announced_for": null,
+    "synopsis": "社会人になりたての女性が、記憶を失ったプリンセスの世話をすることになる物語。",
+    "note": "WeTV Original × COPY A BANGKOK 制作 / WeTV Always More 2027 ラインナップ発表作 / 主演: Zara Rada × Arhoung Nattawadee Pipobpornchai（ZaHoung） / ハッシュタグ #ZaHoung #WeTVAlwaysMore2027 / 情報元: @minemediap",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null,
+    "cast_type": "pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "ZaHoung",
+        "members": [
+          "Zara Rada",
+          "Arhoung Nattawadee"
+        ]
+      }
+    ]
   }
 ]

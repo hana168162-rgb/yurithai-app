@@ -4378,5 +4378,84 @@
       }
     ],
     "title_th": "รับจ้างเลิกรัก"
+  },
+  {
+    "id": 239,
+    "slug": "built-in-love",
+    "title_ja": "Built in Love",
+    "title_en": "Built in Love",
+    "year": 2026,
+    "production": "Studio Wabi Sabi",
+    "episodes": 9,
+    "status": "completed",
+    "age_rating": null,
+    "cast_pair": "Pimji Pimjira × Pineare Pannin（PimjiPineare）× Jara Jennifer × Jennie Naruemon（JaraJennie）",
+    "tags": {
+      "genre": [
+        "ロマンチックコメディ",
+        "建築"
+      ],
+      "relationship": [
+        "同僚"
+      ],
+      "tone": [],
+      "pacing": [],
+      "intimacy": [],
+      "production_quality": [],
+      "warnings": []
+    },
+    "synopsis": "原理原則に生きる建築家 Soul と、風水を信じる風水家 Xinxin。価値観の異なる二人が一緒に働くことになり、少しずつ愛を築いていく。",
+    "review": {
+      "highlights": [
+        "PimjiPineare 主演",
+        "建築家×風水家の異色の組み合わせ"
+      ],
+      "recommend_for": [
+        "お仕事ロマンス好き",
+        "PimjiPineare・JaraJennie ファン"
+      ],
+      "caution_for": [],
+      "body_ja": "Studio Wabi Sabi 制作。主演は Pimji × Pineare（PimjiPineare）、もう 1 組のペアに Jara × Jennie（JaraJennie）。\n\n2026-10-21 放送開始、全 9 話＋Special EP で完結。",
+      "reviewer": "yurithai-editor"
+    },
+    "confidence": "M 中",
+    "note": "Studio Wabi Sabi 制作（@studiowabisabith） / **2 ペア 主演の GL** / メインペア: PimjiPineare（Pimji Pimjira × Pineare Pannin）── 役: Soul（โซล、建築家）× Xinxin（ซินซิน、クセ強め風水家） / サブペア: JaraJennie（Jara Jennifer × Jennie Naruemon） / あらすじ: 原理原則に生きる建築家 Soul と、風水を信じる Zinzin ── 異なる職業・価値観の 2 人が運命で一緒に働くことに。ちぐはぐな関係が「ก่อร่าง（構築）」していく過程で、2 人の心も「ก่อร่างสร้างเลิฟ（愛を構築）」していく。 / タイ語タイトル: ก่อร่างสร้างเลิฟ / 放送開始: 2026-10-21 / 全 9 話＋Special EP / 毎週水曜 20:30 タイ時間（22:30 JST）GMM25 + WeTV UNCUT 21:30 独占 / 情報源: Studio Wabi Sabi 公式 2026-09-23 IG 投稿 / 公式 SNS: @builtinlove (X) / @builtinloveseries (IG) / ハッシュタグ #BuiltinloveSeries #ก่อร่างสร้างเลิฟ #pimjipineare #jarajennie",
+    "cover_gradient": null,
+    "cover_image": "/images/dramas/built-in-love.jpg",
+    "cover_credit": "Studio Wabi Sabi Official Poster (Instagram @studiowabisabith, 2026-09-23)",
+    "instagram_post": null,
+    "youtube_teaser": null,
+    "streaming": [
+      {
+        "platform": "GMM25 (タイ現地)",
+        "url": "https://www.gmm-tv.com/",
+        "note": "放送時: 毎週水曜 20:30 タイ時間（22:30 JST）"
+      },
+      {
+        "platform": "WeTV UNCUT",
+        "url": "https://wetv.vip/th/album/z506bchzh793iok",
+        "note": "UNCUT 版独占（全 9 話＋Special EP）"
+      }
+    ],
+    "title_th": "ก่อร่างสร้างเลิฟ",
+    "cast_type": "multi_pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "PimjiPineare",
+        "members": [
+          "Pimji Pimjira",
+          "Pineare Pannin"
+        ]
+      },
+      {
+        "role": "main",
+        "pair": "JaraJennie",
+        "members": [
+          "Jara Jennifer",
+          "Jennie Naruemon"
+        ]
+      }
+    ]
   }
 ]

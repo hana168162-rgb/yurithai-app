@@ -1,48 +1,43 @@
 [
   {
-    "id": 239,
-    "slug": "built-in-love",
-    "title_ja": "Built in Love",
-    "title_en": "Built in Love",
-    "title_th": "ก่อร่างสร้างเลิฟ",
-    "production": "Studio Wabi Sabi",
-    "cast_pair": "Pimji Pimjira × Pineare Pannin（PimjiPineare）× Jara Jennifer × Jennie Naruemon（JaraJennie）",
+    "id": 268,
+    "slug": "dangerous-queen-special-edition",
+    "title_ja": "Dangerous Queen Special Edition",
+    "title_en": "Dangerous Queen The Series Special Edition",
+    "title_th": "คนโปรดของควีน Special Edition",
+    "production": "S.NUR Entertainment",
+    "cast_pair": "Tangkwa Phinyanech × Nur Desoraya Techapaibul（TKNur）",
     "status": "airing",
-    "note": "Studio Wabi Sabi 制作（@studiowabisabith） / **2 ペア 主演の GL** / メインペア: PimjiPineare（Pimji Pimjira × Pineare Pannin）── 役: Soul（โซล、建築家）× Xinxin（ซินซิน、クセ強め風水家） / サブペア: JaraJennie（Jara Jennifer × Jennie Naruemon） / あらすじ: 原理原則に生きる建築家 Soul と、風水を信じる Zinzin ── 異なる職業・価値観の 2 人が運命で一緒に働くことに。ちぐはぐな関係が「ก่อร่าง（構築）」していく過程で、2 人の心も「ก่อร่างสร้างเลิฟ（愛を構築）」していく。 / タイ語タイトル: ก่อร่างสร้างเลิฟ / 放送期間: 2026-10-21〜 毎週水曜 20:30 タイ時間（22:30 JST）GMM25 + WeTV UNCUT 21:30 独占 / 情報源: Studio Wabi Sabi 公式 2026-09-23 IG 投稿 / 公式 SNS: @builtinlove (X) / @builtinloveseries (IG) / ハッシュタグ #BuiltinloveSeries #ก่อร่างสร้างเลิฟ #pimjipineare #jarajennie",
-    "cover_image": "/images/dramas/built-in-love.jpg",
-    "cover_credit": "Studio Wabi Sabi Official Poster (Instagram @studiowabisabith, 2026-09-23)",
-    "youtube_teaser": null,
+    "note": "S.NUR Entertainment 制作 / 『Dangerous Queen』（2025年）の特別編 / 主演: Tangkwa Phinyanech Aungsuwan（@phinyanech.h）= Keeraphat（Queen）役 × Nur Desoraya Techapaibul（@nurdesoraya）= Bonita 役（TKNur） / 共演: Darran Zeththinich = Piramol（Perf）役、Aun Akrabhaj Bunnag = Keeta（King）役、Hack Chalee Kreechai = Sam 役 / 原作: คุณผู้หญิง（Khun Phuying） / 放送期間: 2026-12-27〜2027-02-07 全 7 話 / 毎週日曜 20:30 タイ時間（22:30 JST）YouTube「Snur Entertainment」 / ハッシュタグ #DangerousQueenSpecialEdition #DQSpecial #TKNur / 情報元: @s.nurentertainment",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": "https://youtu.be/6zTkAcXZIxg",
     "streaming": [
       {
-        "platform": "GMM25 (タイ現地)",
-        "url": "https://www.gmm-tv.com/",
-        "note": "毎週水曜 20:30 タイ時間（22:30 JST）"
-      },
-      {
-        "platform": "WeTV UNCUT",
-        "url": "https://wetv.vip/",
-        "note": "UNCUT 版独占 21:30 タイ時間"
+        "platform": "YouTube（Snur Entertainment）",
+        "url": "https://www.youtube.com/@SnurEntertainment",
+        "note": "毎週日曜 20:30 タイ時間（22:30 JST）"
       }
     ],
-    "start_date": "2026-10-21",
-    "end_date": null,
-    "episodes": null,
-    "cast_type": "multi_pair",
+    "start_date": "2026-12-27",
+    "end_date": "2027-02-07",
+    "episodes": 7,
+    "cast_type": "pair",
     "cast_groups": [
       {
         "role": "main",
-        "pair": "PimjiPineare",
+        "pair": "TKNur",
         "members": [
-          "Pimji Pimjira",
-          "Pineare Pannin"
+          "Tangkwa Phinyanech",
+          "Nur Desoraya"
         ]
       },
       {
-        "role": "main",
-        "pair": "JaraJennie",
+        "role": "costar",
         "members": [
-          "Jara Jennifer",
-          "Jennie Naruemon"
+          "Darran Zeththinich",
+          "Aun Akrabhaj Bunnag",
+          "Hack Chalee Kreechai"
         ]
       }
     ]
@@ -117,7 +112,7 @@
     "production": "Channel 3 / BEC World Original",
     "cast_pair": "Tan Duangkaew × Yuyu Ornicha（TanYuyu）",
     "status": "airing",
-    "note": "Channel 3（CH3 Thailand）× BEC World Original Series 制作 / 主演: Tan Duangkaew Piyaoui（@tanytannn）× Yuyu Ornicha（@yuonc）= TanYuyu / タイ語タイトル: รัก = ร้าย / タイトル直訳「愛と憎しみが同じ重さで」 / 放送開始: 2026-11-06（金） / 公式配信: Ch3Thailand + 3Plus / 情報元: @Ch3Thailand / ハッシュタグ #TanYuyu #LoveMeToHurtMe #รักเท่ากับร้าย",
+    "note": "Channel 3（CH3 Thailand）× BEC World Original Series 制作 / 主演: Tan Duangkaew Piyaoui（@tanytannn）× Yuyu Ornicha（@yuonc）= TanYuyu / タイ語タイトル: รัก = ร้าย / タイトル直訳「愛と憎しみが同じ重さで」 / 放送開始: 2026-11-06（金） / 毎週金曜 20:30 タイ時間（22:30 JST） / 公式配信: Ch3Thailand + 3Plus / 情報元: @Ch3Thailand / ハッシュタグ #TanYuyu #LoveMeToHurtMe #รักเท่ากับร้าย",
     "cover_image": "/images/dramas/love-me-to-hurt-me.jpg",
     "cover_credit": "BEC World Original / Channel 3 Official Poster",
     "youtube_teaser": "https://youtu.be/qawbKsGSPEE",
@@ -125,7 +120,7 @@
       {
         "platform": "Ch3 HD 33 (タイ現地)",
         "url": "https://www.ch3plus.com/",
-        "note": "毎週金曜放送"
+        "note": "毎週金曜 20:30 タイ時間（22:30 JST）"
       },
       {
         "platform": "3Plus",
@@ -296,7 +291,7 @@
     "cast_pair": "Diana Flipo × Yoshi Rinrada Thurapan（DianaYoshi）",
     "status": "airing",
     "synopsis": "輸出入会社の社長 Chama は事業の成功で女性起業家賞を何度も受賞してきた敏腕。会社拡大に伴って増員する中、経理部に応募してきた新卒の Nilmookda と出会い、一目惚れ。花束、ポストイット、差し入れの果物で猛アタックを始めるが、Nilmookda は意図がわからず「誰かに見張られている」とパニック状態に。善意のはずなのに自信を失っていく Chama──オフィスもののスイートロマコメ。",
-    "note": "S Class Entertainment 制作 / **同社初の GL シリーズ** / 監督: **Golf Tanwarin Sukkhapisit**（タイ初のトランスジェンダー国会議員を務めた LGBTQ+ 映画の名匠） / 原作: Chao Planoy（เจ้าปลาน้อย）の Web 小説『I Love You แปลว่าฉันรักเธอ』 / Diana Flipo（タイ・フランス系・ベテラン女優）= Chama（女社長）役、Yoshi Rinrada Thurapan（Miss Tiffany's Universe 2017 優勝者・トランス女優）= Nilmookda（新入社員）役 / サブ: Patcha Patchaploy Rueandaluang / オフィス・職場ロマンス×コメディ / 放送: Channel 3 系 3Plus にて毎週土曜 22:30 / ハッシュタグ #HakNaMyBoss #ฮักนะMyBoss / 情報元: @ch3thailand",
+    "note": "S Class Entertainment 制作 / **同社初の GL シリーズ** / 監督: **Golf Tanwarin Sukkhapisit**（タイ初のトランスジェンダー国会議員を務めた LGBTQ+ 映画の名匠） / 原作: Chao Planoy（เจ้าปลาน้อย）の Web 小説『I Love You แปลว่าฉันรักเธอ』 / Diana Flipo（タイ・フランス系・ベテラン女優）= Chama（女社長）役、Yoshi Rinrada Thurapan（Miss Tiffany's Universe 2017 優勝者・トランス女優）= Nilmookda（新入社員）役 / サブ: Patcha Patchaploy Rueandaluang / オフィス・職場ロマンス×コメディ / 放送: Channel 3 系 3Plus にて毎週土曜 22:30（タイ時間） / UNCUT 版: WeTV・GagaOOLala / 全 10 話 / ハッシュタグ #HakNaMyBoss #ฮักนะMyBoss / 情報元: @ch3thailand",
     "cover_image": "/images/dramas/hak-na-my-boss.jpg",
     "cover_credit": null,
     "youtube_teaser": "https://youtu.be/uXpZBnvfVj8",
@@ -305,10 +300,20 @@
         "platform": "3Plus（Channel 3）",
         "url": "https://ch3plus.com/",
         "note": "毎週土曜 22:30"
+      },
+      {
+        "platform": "WeTV UNCUT",
+        "url": "https://wetv.vip/th/album/507916a4ee5xp3f",
+        "note": "UNCUT 版"
+      },
+      {
+        "platform": "GagaOOLala",
+        "url": "https://www.gagaoolala.com/",
+        "note": "UNCUT 版"
       }
     ],
     "start_date": null,
     "end_date": null,
-    "episodes": null
+    "episodes": 10
   }
 ]

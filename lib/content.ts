@@ -62,9 +62,10 @@ function isPremieringSoon(d: UpcomingDrama): boolean {
  * start_date は announced_for から抽出、その他 watching 固有フィールドは null / undefined。
  */
 function promoteUpcomingToWatching(d: UpcomingDrama): WatchingDrama {
-  const premiere = parseAnnouncedDate(d);
-  const startDate = premiere
-    ? `${premiere.getUTCFullYear()}-${String(premiere.getUTCMonth() + 1).padStart(2, "0")}-${String(premiere.getUTCDate()).padStart(2, "0")}`
+  // Date を経由すると UTC 変換で1日前にずれるため、announced_for の年月日をそのまま使う
+  const m = (d.announced_for || "").match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+  const startDate = m
+    ? `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`
     : null;
   return {
     id: d.id,

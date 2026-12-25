@@ -112,7 +112,7 @@
     "production": "Channel 3 / BEC World Original",
     "cast_pair": "Tan Duangkaew × Yuyu Ornicha（TanYuyu）",
     "status": "airing",
-    "note": "Channel 3（CH3 Thailand）× BEC World Original Series 制作 / 主演: Tan Duangkaew Piyaoui（@tanytannn）× Yuyu Ornicha（@yuonc）= TanYuyu / タイ語タイトル: รัก = ร้าย / タイトル直訳「愛と憎しみが同じ重さで」 / 放送開始: 2026-11-06（金） / 毎週金曜 20:30 タイ時間（22:30 JST） / 公式配信: Ch3Thailand + 3Plus / 情報元: @Ch3Thailand / ハッシュタグ #TanYuyu #LoveMeToHurtMe #รักเท่ากับร้าย",
+    "note": "Channel 3（CH3 Thailand）× BEC World Original Series 制作 / 主演: Tan Duangkaew Piyaoui（@tanytannn）× Yuyu Ornicha（@yuonc）= TanYuyu / タイ語タイトル: รัก = ร้าย / タイトル直訳「愛と憎しみが同じ重さで」 / 放送開始: 2026-11-06（金） / 毎週金曜 20:30 タイ時間（22:30 JST） / 公式配信: Ch3Thailand + 3Plus / iQIYI 毎週金曜 22:00 タイ時間（24:00 JST） / 情報元: @Ch3Thailand @iqiyithailand / ハッシュタグ #TanYuyu #LoveMeToHurtMe #รักเท่ากับร้าย",
     "cover_image": "/images/dramas/love-me-to-hurt-me.jpg",
     "cover_credit": "BEC World Original / Channel 3 Official Poster",
     "youtube_teaser": "https://youtu.be/qawbKsGSPEE",
@@ -126,6 +126,11 @@
         "platform": "3Plus",
         "url": "https://www.ch3plus.com/",
         "note": "同時配信"
+      },
+      {
+        "platform": "iQIYI",
+        "url": "https://www.iq.com/",
+        "note": "毎週金曜 22:00 タイ時間（24:00 JST）"
       }
     ],
     "start_date": "2026-11-06",

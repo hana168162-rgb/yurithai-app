@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { getUpcomingSortedByDate, actresses } from "@/lib/content";
 import { DramaListNav } from "@/components/DramaListNav";
 import { DramaFilterBar } from "@/components/DramaFilterBar";
@@ -5,33 +6,44 @@ import { DramaFilterBar } from "@/components/DramaFilterBar";
 // 放送開始日が来た作品の取り扱いを反映するため、1時間ごとに再生成
 export const revalidate = 3600;
 
-export const metadata = {
-  title: "公開予定のタイGLドラマ一覧｜まもなく配信開始の新作",
-  description:
-    "これから放送・配信予定のタイGL（タイ百合）ドラマ最新ラインナップを網羅。The Fire、Cranium、Moonshadow、Her、Ditto、Love's Echoes、Wish upon a star、Third Person、Hak Na My Boss など主要ペアの新作情報を日本語で。",
-  keywords: [
-    "タイGL",
-    "タイGLドラマ",
-    "タイGL 公開予定",
-    "タイGL 新作",
-    "タイGL 2026",
-    "タイ百合 新作",
-    "Cranium",
-    "Her",
-    "Ditto",
-    "Moonshadow",
-    "The Fire",
-    "YuriThai",
-    "ユリタイ",
-  ],
-  alternates: { canonical: "https://yurithai.jp/dramas/upcoming" },
-  openGraph: {
-    title: "公開予定のタイGLドラマ｜YuriThai",
-    url: "https://yurithai.jp/dramas/upcoming",
-    type: "website",
-    siteName: "YuriThai（ユリタイ）",
-  },
-};
+/** 日本時間の「YYYY年M月」（ISR で再生成されるたびに最新の年月になる） */
+function jstYearMonth(): { y: number; m: number; label: string } {
+  const now = new Date(Date.now() + 9 * 60 * 60 * 1000);
+  const y = now.getUTCFullYear();
+  const m = now.getUTCMonth() + 1;
+  return { y, m, label: `${y}年${m}月` };
+}
+
+export function generateMetadata(): Metadata {
+  const { y } = jstYearMonth();
+  const titles = getUpcomingSortedByDate().map((d) => d.title_ja);
+  const sample = titles.slice(0, 8).join("、");
+  return {
+    title: `公開予定のタイGLドラマ一覧（${y}〜${y + 1}年）｜新作ラインナップ`,
+    description: `これから放送・配信予定のタイGL（タイ百合）ドラマ${titles.length}作品の最新ラインナップ。${sample}${
+      titles.length > 8 ? " など" : ""
+    }の主演ペア・あらすじ・最新情報を日本語でまとめています。`,
+    keywords: [
+      "タイGL",
+      "タイGLドラマ",
+      "タイGL 公開予定",
+      "タイGL 新作",
+      `タイGL ${y}`,
+      `タイGL ${y + 1}`,
+      "タイ百合 新作",
+      ...titles.slice(0, 8),
+      "YuriThai",
+      "ユリタイ",
+    ],
+    alternates: { canonical: "https://yurithai.jp/dramas/upcoming" },
+    openGraph: {
+      title: `公開予定のタイGLドラマ（${y}〜${y + 1}年）｜YuriThai`,
+      url: "https://yurithai.jp/dramas/upcoming",
+      type: "website",
+      siteName: "YuriThai（ユリタイ）",
+    },
+  };
+}
 
 export default function UpcomingPage() {
   // 公開日が近い順（具体的日付 → 年/月のみ → 未発表/pending の順）

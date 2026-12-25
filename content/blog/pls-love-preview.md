@@ -2,12 +2,15 @@
 title: "PLS Love 完全プレビュー ── LenaMiu 再結成、Reverse 原作の Channel 3 話題作"
 description: "Channel 3 / BEC World が贈る 2026 年注目の GL「PLS Love（รักได้ไหม）」。My Safe Zone 以来となる LenaMiu 再共演、Reverse 原作小説のドラマ化、階級差×クラブホストという構図。放送前に整理しておきたい情報を、事実ベースでまとめます。"
 date: "2026-07-10"
+updated: "2026-12-26"
 category: "preview"
 tags: ["タイGL", "PLS Love", "LenaMiu", "Lena", "Miu", "Channel 3", "BEC World", "Reverse", "リバース", "My Safe Zone", "2026", "予告", "プレビュー"]
 cover_image: "/images/dramas/pls-love.jpg"
 ---
 
-Channel 3 / BEC World が 2026 年下半期に投じる話題の GL、**[PLS Love（รักได้ไหม）](/dramas/upcoming)** の予告編（[https://youtu.be/N6bdFaf37Ms](https://youtu.be/N6bdFaf37Ms)）が公開されました。
+> **【追記 2026年12月26日】** PLS Love は全8話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/pls-love)にまとめています。以下は放送前に書いた内容です。
+
+Channel 3 / BEC World が 2026 年下半期に投じる話題の GL、**[PLS Love（รักได้ไหม）](/dramas/pls-love)** の予告編（[https://youtu.be/N6bdFaf37Ms](https://youtu.be/N6bdFaf37Ms)）が公開されました。
 
 **[My Safe Zone](/dramas/my-safe-zone)**（2025）以来となる **LenaMiu 再共演**、**Reverse 原作**、そして **Channel 3 系列という編成規模**。放送前の期待値としては、2026 年下半期のなかでもトップクラスの話題作です。
 

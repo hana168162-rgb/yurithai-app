@@ -2,10 +2,13 @@
 title: "本日プレミア：In Love Forever 第1話 — LingOrm 第3作、今夜 22:30 JST から"
 description: "2026年6月19日（金）22:30 JST、LingOrm の Channel 3 第3作『In Love Forever（วาดฝันวันวิวาห์）』第1話が放送開始。離婚した夫婦が second chance で再会する偽装夫婦メロドラマ。視聴方法・第1話の注目ポイント・ハッシュタグまで、今夜観るための速報ガイド。"
 date: "2026-06-19"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["In Love Forever", "LingOrm", "LingLing Kwong", "Orm Kornnaphat", "BEC World Originals", "Channel 3", "プレミア", "本日放送"]
 cover_image: "/images/dramas/in-love-forever.jpg"
 ---
+
+> **【追記 2026年12月26日】** In Love Forever は全12話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/in-love-forever)にまとめています。以下は放送前に書いた内容です。
 
 ついにきます。
 [LingOrm](/blog/lingorm-history) の Channel 3 第3作 **[In Love Forever（วาดฝันวันวิวาห์）](/dramas/in-love-forever)** が、**本日2026年6月19日（金）22:30 JST**（タイ時間 20:30）に第1話プレミアを迎えます。

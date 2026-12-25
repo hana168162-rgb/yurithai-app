@@ -2,10 +2,13 @@
 title: "Girl Rules 完結直前ガイド — NamtanFilm × MilkLove × ViewMim、3組共演の総括"
 description: "2026年6月1日に最終話を迎える Girl Rules。NamtanFilm・MilkLove・ViewMim という GMMTV の3組が共演するアンサンブルGLの見どころと、完結に向けた注目ポイントを整理します。"
 date: "2026-05-24"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["Girl Rules", "NamtanFilm", "MilkLove", "ViewMim", "GMMTV", "完結直前", "3組共演"]
 cover_image: "/images/dramas/girl-rules.jpg"
 ---
+
+> **【追記 2026年12月26日】** Girl Rules は全12話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/girl-rules)にまとめています。以下は放送前に書いた内容です。
 
 GMMTV が誇る人気ペアを**一度に3組**そろえた話題作 **[Girl Rules](/dramas/girl-rules)** が、
 **2026年6月1日に最終話**を迎えます。

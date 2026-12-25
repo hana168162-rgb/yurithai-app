@@ -2,12 +2,15 @@
 title: "Always Remember プレビュー ── Grace Budsarin、Mate 以来の GL 復帰作"
 description: "ZENSE Entertainment × Nezt Media 共同制作の新作 GL「Always Remember（รักเธอฝังใจ）」。Grace Budsarin が Mate 以来となる GL 主演に復帰。涙のティーザーが解禁された話題作について、確認済みの事実だけを整理してお届けします。"
 date: "2026-07-10"
+updated: "2026-12-26"
 category: "preview"
 tags: ["タイGL", "Always Remember", "Grace Budsarin", "Grace", "ZENSE Entertainment", "Nezt Media", "Mate", "2026", "予告", "プレビュー"]
 cover_image: "/images/dramas/mate.jpg"
 ---
 
-**[Always Remember（รักเธอฝังใจ）](/dramas/upcoming)** のティーザー（[https://youtu.be/zpmrwzAUZOc](https://youtu.be/zpmrwzAUZOc)）が公開されました。
+> **【追記 2026年12月26日】** Grace の相手役は **Whan Chananan** に決まり、GraceWhan として主演します（情報元: @zense_series）。最新情報は[作品ページ](/dramas/always-remember)をご覧ください。
+
+**[Always Remember（รักเธอฝังใจ）](/dramas/always-remember)** のティーザー（[https://youtu.be/zpmrwzAUZOc](https://youtu.be/zpmrwzAUZOc)）が公開されました。
 
 タイ GL 界にとってこの作品が持つ意味は、なんと言っても **Grace Budsarin の GL 主演復帰**です。**[Mate](/dramas/mate)**（2024）以来の GL 主演作 ── その事実だけで、放送前から注目度は高まっています。
 
@@ -69,13 +72,13 @@ Always Remember は、以下の 3 点で **2026 年下半期に注目すべき�
 2. **ZENSE ふたたび × Nezt Media**：Mate と同じホーム制作元＋新パートナー
 3. **涙のティーザー**：ライトではなく重厚な情感 GL を約束する編集
 
-公式アナウンスが解禁され次第、当サイトでも本記事に追記していきます。作品ページは [公開予定ドラマ一覧](/dramas/upcoming) からアクセスできます。
+公式アナウンスが解禁され次第、当サイトでも本記事に追記していきます。[作品ページ](/dramas/always-remember)はこちら。
 
 ---
 
 ## 参考文献
 
-- **[Always Remember 作品ページ](/dramas/upcoming)** ── 制作元・キャスト・公式ハッシュタグの由来（yurithai 編集部の整理）
+- **[Always Remember 作品ページ](/dramas/always-remember)** ── 制作元・キャスト・公式ハッシュタグの由来（yurithai 編集部の整理）
 - **[Mate 作品ページ](/dramas/mate)** ── Grace の GL 主演前作・GraceOaey ペアの位置づけ
 - Always Remember ティーザー YouTube：https://youtu.be/zpmrwzAUZOc
 - Grace Budsarin 公式 IG：[@gracebudsarin](https://instagram.com/gracebudsarin)

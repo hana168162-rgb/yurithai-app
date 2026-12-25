@@ -2,10 +2,13 @@
 title: "2026年タイGL注目作 — 放送中・公開予定の話題作完全ガイド"
 description: "2026年に放送中・公開予定のタイGL作品を網羅。FreenBecky、LingOrm、LMSY、EngLot、GinJay、MilkLove、NamtanFilm、EmiBonnie、PahnFond、LenaMiu ほか主要ペアの新作情報を日本語で。"
 date: "2026-05-29"
+updated: "2026-12-26"
 category: "annual-feature"
 tags: ["2026", "注目作", "新作", "公開予定", "タイGL", "In Love Forever", "Third Person"]
 cover_image: "/images/dramas/the-air.jpg"
 ---
+
+> **【追記 2026年12月26日】** この記事は公開当時の内容です。紹介した作品の多くはすでに放送を終えています。いま放送中の作品は[2026年12月 放送中のタイGLドラマ一覧](/blog/airing-thai-gl-2026-december)、これからの新作は[GMMTV NEXT のGL新作まとめ](/blog/gmmtv-next-gl-lineup-2027)と[GMMTV以外の新作タイGLまとめ](/blog/upcoming-thai-gl-new-studios-2027)にまとめています。
 
 2025年から2026年にかけて、タイGLは黄金期に突入しました。GMMTV単体で2026年に8作品、CHANGE2561・IDOLFACTORY・Star Hunter Entertainment・Channel 3 / BEC World・Mine Media Production・ME MIND Y・Kongthup Production など、参入スタジオも多様化。本記事では2026年5月29日時点で**放送中**の作品と、年内に**公開予定**の作品を整理してご案内します。
 

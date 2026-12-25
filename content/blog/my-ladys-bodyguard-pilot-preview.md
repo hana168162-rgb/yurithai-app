@@ -2,10 +2,13 @@
 title: "My Lady's Bodyguard 先行ガイド — OrmFolk 第3作、6月25日プレミアの時代劇GL"
 description: "Kongthup's Production が送る OrmFolk 第3作『My Lady's Bodyguard（องครักษ์พิทักษ์แม่หญิงจอมซน）』が2026年6月25日（木）プレミア。お転婆お姫さま × 女性護衛官という身分差ロマンスを、タイ伝統衣装の時代劇で描く全11話。配信先・全話スケジュール・OrmFolk 過去2作との接続を、プレミア前にまとめます。"
 date: "2026-06-23"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["My Lady's Bodyguard", "OrmFolk", "Ormsin", "Folk", "Kongthup's Production", "時代劇", "身分差", "プレミア", "2026"]
 cover_image: "/images/dramas/my-ladys-bodyguard.jpg"
 ---
+
+> **【追記 2026年12月26日】** My Lady's Bodyguard は全11話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/my-ladys-bodyguard)にまとめています。以下は放送前に書いた内容です。
 
 **[OrmFolk](/blog/ormfolk-feature)（Ormsin × Folk）の 3 作目**、いよいよ **本日プレミア**を迎えました。
 

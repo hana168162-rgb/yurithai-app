@@ -2,10 +2,13 @@
 title: "Hak Na My Boss 先行ガイド — タイGL 史上もっとも『トランスインクルーシブ』な制作体制で挑むオフィスロマンス"
 description: "S Class Entertainment 初の GL シリーズ『Hak Na My Boss（ฮักนะ My Boss）』を公開前に整理。監督 Tanwarin Sukkhapisit（タイ初のトランス国会議員）× 主演 Yoshi Rinrada（Miss Tiffany 2017 優勝者）× ベテラン Diana Flipo という座組み、原作 Chao Planoy の Web 小説、職場ロマンスの軸まで先行解説。"
 date: "2026-06-11"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["Hak Na My Boss", "DianaYoshi", "S Class Entertainment", "Tanwarin Sukkhapisit", "Yoshi Rinrada", "Diana Flipo", "Chao Planoy", "オフィスロマンス", "パイロット"]
 cover_image: "/images/dramas/hak-na-my-boss.jpg"
 ---
+
+> **【追記 2026年12月26日】** Hak Na My Boss は放送が始まりました。3Plus で毎週土曜に配信中です。最新情報は[作品ページ](/dramas/hak-na-my-boss)と[放送中のタイGL一覧](/blog/airing-thai-gl-2026-december)をご覧ください。以下は放送前に書いた内容です。
 
 S Class Entertainment が**同社初の GL シリーズ**として打ち出す **[Hak Na My Boss（ฮักนะ My Boss）](/dramas/hak-na-my-boss)**——
 英題は **MY BOSS I LOVE YOU**。

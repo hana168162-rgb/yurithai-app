@@ -2,10 +2,13 @@
 title: "2026 年 9 月、タイ GL プレミア週間 ── 1 週間で 4 作品が始まる異例のラッシュ"
 description: "9 月 5 日（土）Juliet & Juliet、9 月 6 日（日）Fairway of Love、9 月 7 日（月）Khom Khlang、そして 9 月 11 日（金）PLS Love ── わずか 1 週間の間に、シェイクスピア再解釈・スポーツ GL・スーパーナチュラル GL・階級差ロマンスと、まったく色の違う 4 作品が一気にプレミアを迎える。夏の完結ラッシュから秋の新作サイクルへの切り替え点をまとめました。"
 date: "2026-08-19"
+updated: "2026-12-26"
 category: "news"
 tags: ["タイGL", "2026", "9月", "プレミア", "Juliet & Juliet", "Fairway of Love", "Khom Khlang", "PLS Love", "MingmingNepjune", "IngCartoon", "PuinoonBint", "LenaMiu", "OPEN LABEL", "Mojo Muse", "Star Hunter", "Channel 3"]
 cover_image: "/images/dramas/pls-love.jpg"
 ---
+
+> **【追記 2026年12月26日】** この記事は公開当時の内容です。紹介した作品の多くはすでに放送を終えています。いま放送中の作品は[2026年12月 放送中のタイGLドラマ一覧](/blog/airing-thai-gl-2026-december)、これからの新作は[GMMTV NEXT のGL新作まとめ](/blog/gmmtv-next-gl-lineup-2027)と[GMMTV以外の新作タイGLまとめ](/blog/upcoming-thai-gl-new-studios-2027)にまとめています。
 
 2026 年 9 月上旬、タイ GL は **異例のプレミア密集** を迎えます。
 

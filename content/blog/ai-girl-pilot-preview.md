@@ -2,10 +2,13 @@
 title: "AI Girl Series 先行ガイド — タイ初の人型AIロボットGL、7月1日プレミア（1週間延期）"
 description: "Me Mind Y の More Than Her Project 第2弾『AI Girl Series（จะ Gen จนกว่าจะเจอ）』が2026年7月1日に YouTube プレミア（公式アナウンスにより当初の6/24から1週間延期）。Mayyu Kawisara × Chanya Amarit Duval、脚本は MAME。タイGL初の人型AIロボット題材作品の見どころ・配信先・全7話スケジュールを、プレミア前にまとめます。"
 date: "2026-06-08"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["AI Girl", "MayyuChanya", "Me Mind Y", "MAME", "More Than Her Project", "AI", "ロボット", "パイロット"]
 cover_image: "/images/dramas/ai-girl.jpg"
 ---
+
+> **【追記 2026年12月26日】** AI Girl は全7話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/ai-girl)にまとめています。以下は放送前に書いた内容です。
 
 タイGL ファンが**6月後半の最大の事件**として注目しているのが、**[AI Girl Series（จะ Gen จนกว่าจะเจอ）](/dramas/ai-girl)** です。
 **Me Mind Y** が「More Than Her Project」第2弾として打ち出す本作は、**タイGL 史上初の "人型 AI ロボット" 題材作品**。

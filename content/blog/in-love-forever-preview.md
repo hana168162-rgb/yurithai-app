@@ -2,10 +2,13 @@
 title: "In Love Forever 予告 — LingOrm 第3作、離婚した夫婦が「もう一度」と向き合う second chance"
 description: "2026年6月19日 Channel 3 放送開始、LingOrm 第3作『In Love Forever（วาดฝันวันวิวาห์）』。家族の圧力で離婚した弁護士と Gen-Z 相続人が、ビジネス案件で再び「夫婦」を演じることになる second-chance メロドラマ。公開済みの確実な情報源だけで作品概要を整理します。"
 date: "2026-05-29"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["In Love Forever", "LingOrm", "LingLing Kwong", "Orm Kornnaphat", "BEC World Originals", "Channel 3", "Reallyb"]
 cover_image: "/images/dramas/in-love-forever.jpg"
 ---
+
+> **【追記 2026年12月26日】** In Love Forever は全12話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/in-love-forever)にまとめています。以下は放送前に書いた内容です。
 
 2026年5月29日、[LingOrm](/blog/lingorm-history) の新作 **[In Love Forever（วาดฝันวันวิวาห์）](/dramas/in-love-forever)** の公式ティーザーが公開されました。
 **Channel 3 名義としては LingOrm 第3作**、放送開始は **2026年6月19日（金）20:30 タイ時間**。

@@ -2,10 +2,13 @@
 title: "【最終話直前】Hometown Romance ファイナル予習ガイド — LMSY 3部作完結に向けて"
 description: "2026年5月23日、LMSY 3部作の完結編「Hometown Romance」が最終話を迎えます。Affair・Harmony Secret・Hometown Romance の3作を振り返り、最終話で何が見られるかを予習する完全ガイド。"
 date: "2026-05-20"
+updated: "2026-12-26"
 category: "drama-feature"
 tags: ["Hometown Romance", "LMSY", "Lookmhee", "Sonya", "CHANGE2561", "最終話", "3部作"]
 cover_image: "/images/dramas/hometown-romance.jpg"
 ---
+
+> **【追記 2026年12月26日】** Hometown Romance は全8話で放送を終えました。配信先などの最新情報は[作品ページ](/dramas/hometown-romance)にまとめています。 最終話までを振り返った[完結レビュー](/blog/hometown-romance-finale-review)もあわせてどうぞ。以下は最終話の放送前に書いた内容です。
 
 > 📌 **本記事は最終話放送前の「予習ガイド」です。** Hometown Romance は **2026年5月23日に完結**しました。完結後の総括は[Hometown Romance 完結レビュー](/blog/hometown-romance-finale-review)をどうぞ。
 

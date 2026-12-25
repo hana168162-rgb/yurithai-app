@@ -2,10 +2,13 @@
 title: "2026年後半 新作プレビュー徹底版 — In Love Forever・Lunar Secret・Ditto・Hidden Heart・Cranium まで"
 description: "2026年後半に公開予定のタイGL新作を徹底プレビュー。LingOrm の In Love Forever、GinJay の Lunar Secret、MilkLove の Ditto、FreenBecky の Cranium、NoonPraewa の Hidden Heart など注目作を一挙紹介します。"
 date: "2026-05-29"
+updated: "2026-12-26"
 category: "guide"
 tags: ["2026", "公開予定", "In Love Forever", "Lunar Secret", "Third Person", "Ditto", "Hidden Heart", "Cranium", "新作"]
 cover_image: "/images/dramas/the-fire.jpg"
 ---
+
+> **【追記 2026年12月26日】** この記事は公開当時の内容です。紹介した作品の多くはすでに放送を終えています。いま放送中の作品は[2026年12月 放送中のタイGLドラマ一覧](/blog/airing-thai-gl-2026-december)、これからの新作は[GMMTV NEXT のGL新作まとめ](/blog/gmmtv-next-gl-lineup-2027)と[GMMTV以外の新作タイGLまとめ](/blog/upcoming-thai-gl-new-studios-2027)にまとめています。
 
 2026年前半も豊作だったタイGL。後半はさらに**大型作・続編・新ペアデビュー**が控えています。
 本記事では、2026年後半に公開予定の注目作を、ペア・スタジオ・見どころとともに一挙プレビューします。

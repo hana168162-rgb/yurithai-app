@@ -2,10 +2,13 @@
 title: "予告解禁ラッシュ ── 2026年下半期に向けた注目のタイGL新作5本"
 description: "2026年7月、タイGL界隈は予告解禁ラッシュ。今週土曜スタートの The Fire、Century UU 新機軸 Love Above The Clouds、MGI Beyond 発 Under Her Rules、Mandee Work の Did You Know、そして初のゴルフ舞台 Fairway of Love ── 一気に紹介します。"
 date: "2026-07-10"
+updated: "2026-12-26"
 category: "news"
 tags: ["タイGL", "予告", "新作", "2026", "The Fire", "Under Her Rules", "Love Above The Clouds", "Did You Know", "Fairway of Love", "4 Elements", "NamneungNoey", "MeenBabe", "ThisaAnna", "ClaudinePraew", "IngCartoon"]
 cover_image: "/images/dramas/the-fire.jpg"
 ---
+
+> **【追記 2026年12月26日】** この記事は公開当時の内容です。紹介した作品の多くはすでに放送を終えています。いま放送中の作品は[2026年12月 放送中のタイGLドラマ一覧](/blog/airing-thai-gl-2026-december)、これからの新作は[GMMTV NEXT のGL新作まとめ](/blog/gmmtv-next-gl-lineup-2027)と[GMMTV以外の新作タイGLまとめ](/blog/upcoming-thai-gl-new-studios-2027)にまとめています。
 
 タイGL は 2026 年下半期、**予告解禁ラッシュ**の真っ最中です。
 

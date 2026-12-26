@@ -792,5 +792,65 @@
         ]
       }
     ]
+  },
+  {
+    "id": 270,
+    "slug": "last-call",
+    "title_ja": "LAST CALL",
+    "title_en": "LAST CALL",
+    "title_th": "แก้วสุดท้ายเพื่อเธอ",
+    "production": "Kongthup's Production",
+    "cast_pair": "Praifah Penpat × Bebell Patthanarat（PraifahBebell）",
+    "status": "upcoming",
+    "announced_for": "2027年1月28日",
+    "synopsis": "Shadow of Love の PraifahBebell が再び主演を務める Kongthup's Production の GL シリーズ。",
+    "note": "Kongthup's Production 制作 / 公開日: 2027-01-28 / 配信: YouTube Kongthup's Channel / 主演: Praifah Penpat（@praifahkrp）× Bebell Patthanarat = PraifahBebell（Shadow of Love に続く主演共演） / 共演: Mimb Nuttanun / タイ語タイトル: แก้วสุดท้ายเพื่อเธอ / ハッシュタグ #LastCall #PraifahBebell / 情報元: @kongthupsproduction",
+    "cover_image": "https://sls8b7fsktv56vzr.public.blob.vercel-storage.com/dramas/last-call.jpg",
+    "cover_credit": "Kongthup's Production Official Visual (Instagram @kongthupsproduction, 2026-12-25)",
+    "youtube_teaser": null,
+    "cast_type": "pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "PraifahBebell",
+        "members": [
+          "Praifah Penpat",
+          "Bebell Patthanarat"
+        ]
+      },
+      {
+        "role": "costar",
+        "members": [
+          "Mimb Nuttanun"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "slug": "yes-maybe-no",
+    "title_ja": "YES maybe NO",
+    "title_en": "YES maybe NO",
+    "title_th": "เหมือนจะใช่เมื่อใจมีรัก",
+    "production": "Kongthup's Production",
+    "cast_pair": "Tan Tanthanatcha × Zanook Nadnada（TanZanook）",
+    "status": "upcoming",
+    "announced_for": null,
+    "synopsis": "友達以上、でも「愛」と呼ぶ勇気はまだない ── パットとパイ、二人の女性の関係を描く GL シリーズ。",
+    "note": "Kongthup's Production 制作 / 主演: Tan Tanthanatcha × Zanook Nadnada = TanZanook / 物語の中心: Pat（แพท）と Pie（พาย） / 原作小説: 『Yes! รักนี้ใช่เลย』『No! ก็ว่าจะไม่รัก』 / 2026-09-24 Official Pilot を YouTube Kongthup's Channel で公開 / タイ語タイトル: เหมือนจะใช่เมื่อใจมีรัก / ハッシュタグ #YESmaybeNO #TanZanook / 情報元: @kongthupsproduction",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null,
+    "cast_type": "pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "TanZanook",
+        "members": [
+          "Tan Tanthanatcha",
+          "Zanook Nadnada"
+        ]
+      }
+    ]
   }
 ]

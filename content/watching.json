@@ -112,7 +112,7 @@
     "production": "Channel 3 / BEC World Original",
     "cast_pair": "Tan Duangkaew × Yuyu Ornicha（TanYuyu）",
     "status": "airing",
-    "note": "Channel 3（CH3 Thailand）× BEC World Original Series 制作 / 主演: Tan Duangkaew Piyaoui（@tanytannn）× Yuyu Ornicha（@yuonc）= TanYuyu / タイ語タイトル: รัก = ร้าย / タイトル直訳「愛と憎しみが同じ重さで」 / 放送期間: 2026-11-06〜2026-12-25（金） / 毎週金曜 20:30 タイ時間（22:30 JST） / 公式配信: Ch3Thailand + 3Plus / iQIYI 毎週金曜 22:00 タイ時間（24:00 JST） / 情報元: @Ch3Thailand @iqiyithailand / ハッシュタグ #TanYuyu #LoveMeToHurtMe #รักเท่ากับร้าย",
+    "note": "Channel 3（CH3 Thailand）× BEC World Original Series 制作 / 主演: Tan Duangkaew Piyaoui（@tanytannn）× Yuyu Ornicha（@yuonc）= TanYuyu / タイ語タイトル: รัก = ร้าย / タイトル直訳「愛と憎しみが同じ重さで」 / 放送期間: 2026-11-06〜2026-12-25（金） 全 8 話 / 毎週金曜 20:30 タイ時間（22:30 JST） / 公式配信: Ch3Thailand + 3Plus / iQIYI 毎週金曜 22:00 タイ時間（24:00 JST） / 情報元: @Ch3Thailand @iqiyithailand / ハッシュタグ #TanYuyu #LoveMeToHurtMe #รักเท่ากับร้าย",
     "cover_image": "/images/dramas/love-me-to-hurt-me.jpg",
     "cover_credit": "BEC World Original / Channel 3 Official Poster",
     "youtube_teaser": "https://youtu.be/qawbKsGSPEE",
@@ -135,7 +135,7 @@
     ],
     "start_date": "2026-11-06",
     "end_date": "2026-12-25",
-    "episodes": null
+    "episodes": 8
   },
   {
     "id": 238,
@@ -296,7 +296,7 @@
     "cast_pair": "Diana Flipo × Yoshi Rinrada Thurapan（DianaYoshi）",
     "status": "airing",
     "synopsis": "輸出入会社の社長 Chama は事業の成功で女性起業家賞を何度も受賞してきた敏腕。会社拡大に伴って増員する中、経理部に応募してきた新卒の Nilmookda と出会い、一目惚れ。花束、ポストイット、差し入れの果物で猛アタックを始めるが、Nilmookda は意図がわからず「誰かに見張られている」とパニック状態に。善意のはずなのに自信を失っていく Chama──オフィスもののスイートロマコメ。",
-    "note": "S Class Entertainment 制作 / **同社初の GL シリーズ** / 監督: **Golf Tanwarin Sukkhapisit**（タイ初のトランスジェンダー国会議員を務めた LGBTQ+ 映画の名匠） / 原作: Chao Planoy（เจ้าปลาน้อย）の Web 小説『I Love You แปลว่าฉันรักเธอ』 / Diana Flipo（タイ・フランス系・ベテラン女優）= Chama（女社長）役、Yoshi Rinrada Thurapan（Miss Tiffany's Universe 2017 優勝者・トランス女優）= Nilmookda（新入社員）役 / サブ: Patcha Patchaploy Rueandaluang / オフィス・職場ロマンス×コメディ / 放送: Channel 3 系 3Plus にて毎週土曜 22:30（タイ時間） / UNCUT 版: WeTV・GagaOOLala / 全 10 話 / ハッシュタグ #HakNaMyBoss #ฮักนะMyBoss / 情報元: @ch3thailand",
+    "note": "S Class Entertainment 制作 / **同社初の GL シリーズ** / 監督: **Golf Tanwarin Sukkhapisit**（タイ初のトランスジェンダー国会議員を務めた LGBTQ+ 映画の名匠） / 原作: Chao Planoy（เจ้าปลาน้อย）の Web 小説『I Love You แปลว่าฉันรักเธอ』 / Diana Flipo（タイ・フランス系・ベテラン女優）= Chama（女社長）役、Yoshi Rinrada Thurapan（Miss Tiffany's Universe 2017 優勝者・トランス女優）= Nilmookda（新入社員）役 / サブ: Patcha Patchaploy Rueandaluang / オフィス・職場ロマンス×コメディ / 放送開始: 2026-11-28（土） / 放送: Channel 3・3Plus にて毎週土曜 22:30（タイ時間） / UNCUT 版: WeTV・GagaOOLala / 全 10 話 / ハッシュタグ #HakNaMyBoss #ฮักนะMyBoss / 情報元: @ch3thailand",
     "cover_image": "/images/dramas/hak-na-my-boss.jpg",
     "cover_credit": null,
     "youtube_teaser": "https://youtu.be/uXpZBnvfVj8",
@@ -317,7 +317,7 @@
         "note": "UNCUT 版"
       }
     ],
-    "start_date": null,
+    "start_date": "2026-11-28",
     "end_date": null,
     "episodes": 10
   }

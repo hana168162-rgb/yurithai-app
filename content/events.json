@@ -784,5 +784,79 @@
     "ticket_info": "2,000 バーツ / 1,500 バーツ（販売開始: 2026-10-01 10:00 ICT、grandticket.net）",
     "official_link": "https://grandticket.net",
     "status": "upcoming"
+  },
+  {
+    "id": "2027-01-09-oxytoxin-final-ep-fan-meeting",
+    "title": "Oxytoxin Final EP Fan Meeting",
+    "title_ja": "Oxytoxin 最終話ファンミーティング",
+    "date": "2027-01-09",
+    "time": null,
+    "timezone": "ICT (タイ時間)",
+    "location": "WORLD MAX CINEMA, SF WORLD CINEMA, Central World, バンコク（タイ）",
+    "location_en": "WORLD MAX CINEMA, SF WORLD CINEMA, Central World, Bangkok, Thailand",
+    "description": "GMMTV の GL シリーズ『Oxytoxin』の最終話ファンミーティング。",
+    "category": "fan-meeting",
+    "color": "#8B5CF6",
+    "pairs": [],
+    "cast": [],
+    "company": "GMMTV",
+    "ticket_info": "2027年1月2日 10:00（タイ時間）ThaiTicketMajor でオンライン販売開始 / 1月3日 10:00 から ThaiTicketMajor 全窓口で販売",
+    "official_link": "https://www.instagram.com/p/DhfP7juMnlj/",
+    "status": "confirmed"
+  },
+  {
+    "id": "2027-01-16-shades-special-episode-premiere",
+    "title": "SHADES SPECIAL EPISODE Premiere",
+    "title_ja": "SHADES Special Episode 第1話プレミア上映イベント",
+    "date": "2027-01-16",
+    "time": null,
+    "timezone": "ICT (タイ時間)",
+    "location": "WORLD MAX CINEMA, SF WORLD CINEMA, Central World, バンコク（タイ）",
+    "location_en": "WORLD MAX CINEMA, SF WORLD CINEMA, Central World, Bangkok, Thailand",
+    "description": "『SHADES Special Episode』の第 1 話を出演者と一緒に観るプレミアイベント。出演者によるスペシャルショーあり。Opal は卒業式出席のため不参加。",
+    "category": "premiere",
+    "color": "#8B5CF6",
+    "pairs": [
+      "NikyEngland",
+      "MookShu",
+      "PuyfaiPloy"
+    ],
+    "cast": [
+      "Niky",
+      "England",
+      "Mook",
+      "Shu",
+      "Mint",
+      "Puyfai",
+      "Ploy"
+    ],
+    "company": "FRT Entertainment",
+    "ticket_info": "2,500 / 1,200 / 700 バーツ、スペシャルパッケージ 890 バーツ（2027年1月6日 19:00 タイ時間 発売開始、7-Eleven・Counter Service All Ticket・allticket.com）",
+    "official_link": "https://www.instagram.com/p/Dhc_HnfILgX/",
+    "status": "confirmed"
+  },
+  {
+    "id": "2027-01-17-buy-my-boss-last-ep",
+    "title": "BUY MY BOSS LAST EP",
+    "title_ja": "Buy My Boss 最終話イベント「LAST EP」",
+    "date": "2027-01-17",
+    "time": null,
+    "timezone": "ICT (タイ時間)",
+    "location": "SF WORLD CINEMA, Central World, バンコク（タイ）",
+    "location_en": "SF WORLD CINEMA, Central World, Bangkok, Thailand",
+    "description": "FRT Entertainment の GL シリーズ『Buy My Boss』の最終話イベント。",
+    "category": "premiere",
+    "color": "#8B5CF6",
+    "pairs": [
+      "YingAom"
+    ],
+    "cast": [
+      "Ying Anada",
+      "Aom Punyawee"
+    ],
+    "company": "FRT Entertainment",
+    "ticket_info": "2,500 / 1,200 / 700 バーツ、スペシャルパッケージ 890 バーツ（ALLTICKET）",
+    "official_link": "https://www.instagram.com/p/Dhc8CwJFiFf/",
+    "status": "confirmed"
   }
 ]

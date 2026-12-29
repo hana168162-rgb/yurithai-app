@@ -676,7 +676,7 @@
     "announced_for": null,
     "pending": true,
     "synopsis": "Star Hunter Entertainment の新作 GL。AndaLookkaew ペア主演で、サブに NoonPraewa ペアも参加。",
-    "note": "Star Hunter Entertainment 制作 / 公式専用アカウント @remaintheseries 運営中 / 主演: Anda Anunta（@anda_anunta）× Lookkaew Kamollak（@lookkaeww_k）= AndaLookkaew（Khom Khlang サブペアからメイン昇格） / サブペア: Praewa Putticha（@praewa.era）× Noon Thunyaphat（@noonntyp）= NoonPraewa（Hidden Heart メインペアがここでもサブ出演） / 2026-05-24 บวงสรวง（オープニングセレモニー）実施 / 2026-11-11 Fitting 実施 / 2026-11-22 撮影開始（Q1） / 2026-12-18 撮影 Q5、2026-12-20 撮影 Q6 実施 / 情報元: @starhunter_entertainment @remaintheseries",
+    "note": "Star Hunter Entertainment 制作 / 公式専用アカウント @remaintheseries 運営中 / 主演: Anda Anunta（@anda_anunta）× Lookkaew Kamollak（@lookkaeww_k）= AndaLookkaew（Khom Khlang サブペアからメイン昇格） / サブペア: Praewa Putticha（@praewa.era）× Noon Thunyaphat（@noonntyp）= NoonPraewa（Hidden Heart メインペアがここでもサブ出演） / 2026-05-24 บวงสรวง（オープニングセレモニー）実施 / 2026-11-11 Fitting 実施 / 2026-11-22 撮影開始（Q1） / 2026-12-18 撮影 Q5、2026-12-20 撮影 Q6 実施 / 配信: WeTV（WeTV 2027 ラインナップ） / 情報元: @starhunter_entertainment @remaintheseries",
     "cover_image": null,
     "cover_credit": null,
     "youtube_teaser": null,
@@ -868,5 +868,59 @@
     "cover_image": null,
     "cover_credit": null,
     "youtube_teaser": null
+  },
+  {
+    "id": 273,
+    "slug": "khom-khlang-2",
+    "title_ja": "Khom Khlang 2: Khom Nang",
+    "title_en": "Khom Khlang 2: Khom Nang",
+    "title_th": "ข่มขลัง 2 ภาค ข่มนาง",
+    "production": "Star Hunter Entertainment",
+    "cast_pair": "Puinoon Warangsiri × Bint Sireethorn（PuinoonBint）",
+    "status": "upcoming",
+    "announced_for": "2027年予定",
+    "synopsis": "『Khom Khlang』の続編となる WeTV Original。PuinoonBint が再び主演を務める。",
+    "note": "Star Hunter Entertainment 制作 / WeTV Original / 『Khom Khlang』の続編 / 主演: Puinoon Warangsiri（@pn.noonn）× Bint Sireethorn（@bintsireethorn）= PuinoonBint / 2026-11-26 WeTV 2027 ラインナップで発表 / 配信: WeTV / ハッシュタグ #KhomKhlang2 #ข่มนาง #WeTVOriginal / 情報元: @starhunter_ent",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": "https://youtu.be/PpXgl4QnI9k",
+    "cast_type": "pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "PuinoonBint",
+        "members": [
+          "Puinoon Warangsiri",
+          "Bint Sireethorn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 274,
+    "slug": "tok-truan",
+    "title_ja": "Tok Truan The Series",
+    "title_en": "Tok Truan The Series",
+    "title_th": "ตอกตรวน",
+    "production": "Star Hunter Entertainment",
+    "cast_pair": "Anda Anunta × Lookkaew Kamollak（AndaLookkaew）",
+    "status": "upcoming",
+    "announced_for": "2027年予定",
+    "synopsis": "AndaLookkaew が主演を務める Star Hunter Entertainment の WeTV Original シリーズ。",
+    "note": "Star Hunter Entertainment 制作 / WeTV Original / 主演: Anda Anunta（@anda_anunta）= รฐา 役 × Lookkaew Kamollak（@lookkaeww_k）= ล้อม 役（AndaLookkaew） / 2026-11-26 Official Pilot 公開 / 配信: WeTV / ハッシュタグ #TokTruan #ตอกตรวน #WeTVOriginal / 情報元: @starhunter_ent",
+    "cover_image": null,
+    "cover_credit": null,
+    "youtube_teaser": null,
+    "cast_type": "pair",
+    "cast_groups": [
+      {
+        "role": "main",
+        "pair": "AndaLookkaew",
+        "members": [
+          "Anda Anunta",
+          "Lookkaew Kamollak"
+        ]
+      }
+    ]
   }
 ]
